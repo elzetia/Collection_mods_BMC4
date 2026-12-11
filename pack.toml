@@ -1,11 +1,11 @@
 name = "BMC4 - ajouts du serveur"
-version = "2026.12.11-1116"
+version = "2026.12.11-1202"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "24975517fe27e488006be9f8e9783aa7faaf1203246a223abfcc2a0914008def"
+hash = "b90db6bd8c1d7c847a06b4edc9c54a44e9cf5f49c1d4bf7d1d52bd3107a8d61f"
 
 [versions]
 minecraft = "1.20.1"

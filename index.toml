@@ -21,8 +21,8 @@ file = "mods/livrereseau-1.0.0.jar"
 hash = "a46fc24ad90aa3bc6f69e0748568cd810cfe801afcf27db2655f7180b90ca7f6"
 
 [[files]]
-file = "mods/marmitereseau-1.0.0.jar"
-hash = "64a1212ef833f8afd76c3a9f1553fd00a5ce1775378de47a59e672073bff7c4c"
+file = "mods/marmitereseau-1.0.1.jar"
+hash = "56f495180e00f70edf5003a0e45005cb46756082601a7c1114a6a0ec5875ade7"
 
 [[files]]
 file = "resourcepacks/BMC4 Traduction FR/assets/adorabuild_structures/lang/fr_fr.json"
