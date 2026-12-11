@@ -1,0 +1,16 @@
+{
+  "name": "Tristesse temporelle",
+  "icon": "twilightdelight:teardrop_sword",
+  "category": "twilightdelight:effects",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cet effet réduit l'attaque de 10 points et divise par deux la vitesse de déplacement de l'entité ciblée."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightdelight:teardrop_sword",
+      "text": "Infligez-le à un ennemi en utilisant l'épée en forme de larme."
+    }
+  ]
+}

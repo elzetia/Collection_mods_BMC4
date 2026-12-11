@@ -1,0 +1,22 @@
+{
+ "block.spawnersplus.inactive_spawner": "Générateur inactif",
+ "enchantment.spawnersplus.desc": "Permet à certaines créatures de lâcher des âmes à leur mort",
+ "enchantment.spawnersplus.soul_stealing": "Vol d'âmes",
+ "item.spawnersplus.blaze_soul": "Âme de blaze",
+ "item.spawnersplus.cave_spider_soul": "Âme d'araignée bleue",
+ "item.spawnersplus.creeper_soul": "Âme de creeper",
+ "item.spawnersplus.drowned_soul": "Âme de noyé",
+ "item.spawnersplus.husk_soul": "Âme de zombie momifié",
+ "item.spawnersplus.magma_cube_soul": "Âme de cube de magma",
+ "item.spawnersplus.silverfish_soul": "Âme de poisson d'argent",
+ "item.spawnersplus.skeleton_soul": "Âme de squelette",
+ "item.spawnersplus.soul_item_tooltip": "À utiliser sur un générateur inactif",
+ "item.spawnersplus.spawner_fragment": "Fragment de générateur",
+ "item.spawnersplus.spawner_silencer": "Silencieux de générateur",
+ "item.spawnersplus.spawner_silencer_tooltip": "Désactive les générateurs tant qu'il est tenu en main",
+ "item.spawnersplus.spider_soul": "Âme d'araignée",
+ "item.spawnersplus.stray_soul": "Âme de vagabond",
+ "item.spawnersplus.wither_skeleton_soul": "Âme de squelette Wither",
+ "item.spawnersplus.zombie_soul": "Âme de zombie",
+ "itemGroup.spawnersplus.itemGroupName": "Spawners+"
+}

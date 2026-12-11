@@ -1,0 +1,10 @@
+{
+ "serverbrowser.button.favorite": "Favori",
+ "serverbrowser.button.filter": "Filtrer les serveurs",
+ "serverbrowser.button.history": "Historique (en cours)",
+ "serverbrowser.button.next_page": "Suivant : %s",
+ "serverbrowser.button.prev_page": "Préc.",
+ "serverbrowser.button.register": "Enregistrer un serveur",
+ "serverbrowser.error.unreachable_website": "Le site web est actuellement inaccessible",
+ "serverbrowser.server.official": "Officiel"
+}

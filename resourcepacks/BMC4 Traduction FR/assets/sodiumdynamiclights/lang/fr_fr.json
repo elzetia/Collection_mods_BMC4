@@ -1,0 +1,17 @@
+{
+ "sodium.dynamiclights.options.blockentities": "Éclairage dynamique des entités de blocs",
+ "sodium.dynamiclights.options.blockentities.desc": "Si activé, les entités de blocs auront un éclairage dynamique.",
+ "sodium.dynamiclights.options.creeper": "Qualité de l'éclairage des creepers",
+ "sodium.dynamiclights.options.creeper.desc": "Configure la fréquence de mise à jour de l'éclairage des creepers.",
+ "sodium.dynamiclights.options.entities": "Éclairage dynamique des entités",
+ "sodium.dynamiclights.options.entities.desc": "Si activé, les entités (comme les créatures et les objets lâchés) auront un éclairage dynamique.",
+ "sodium.dynamiclights.options.mode": "Mode de qualité",
+ "sodium.dynamiclights.options.mode.desc": "Configure la fréquence de mise à jour des sources de lumière dynamiques",
+ "sodium.dynamiclights.options.page": "Lumières dynamiques",
+ "sodium.dynamiclights.options.self": "Éclairage des objets en main",
+ "sodium.dynamiclights.options.self.desc": "Active les lumières dynamiques provenant du personnage première-personne. Il est recommendé de désactiver cette option si des shaders qui ont leur propre lumières dynamiques sont utilisés.",
+ "sodium.dynamiclights.options.tnt": "Qualité de l'éclairage du TNT",
+ "sodium.dynamiclights.options.tnt.desc": "Configure la fréquence de mise à jour de l'éclairage du TNT.",
+ "sodium.dynamiclights.options.underwater": "Éteindre sous l'eau",
+ "sodium.dynamiclights.options.underwater.desc": "Active la vérification des sources de lumière sensibles à l'eau. C'est-à-dire que certains objets ne vont pas émettre de lumière lorsqu'ils sont dans l'eau."
+}

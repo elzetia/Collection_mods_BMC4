@@ -1,0 +1,14 @@
+{
+ "text.autoconfig.yungsmenutweaks-fabric-1_20_1.option.yungsMenuTweaks.backgroundTexture": "Texture d'arrière-plan personnalisée",
+ "text.autoconfig.yungsmenutweaks-fabric-1_20_1.option.yungsMenuTweaks.backgroundTexture.@Tooltip[0]": "Une texture 16x16 à utiliser comme arrière-plan personnalisé, à la place de la terre habituelle.",
+ "text.autoconfig.yungsmenutweaks-fabric-1_20_1.option.yungsMenuTweaks.backgroundTexture.@Tooltip[1]": "N'a d'effet que si l'option « Activer la texture d'arrière-plan personnalisée » est à true.",
+ "text.autoconfig.yungsmenutweaks-fabric-1_20_1.option.yungsMenuTweaks.enableBackgroundTexture": "Activer la texture d'arrière-plan personnalisée",
+ "text.autoconfig.yungsmenutweaks-fabric-1_20_1.option.yungsMenuTweaks.enableBackgroundTexture.@Tooltip[0]": "Si activée, une texture d'arrière-plan personnalisée sera utilisée lorsque c'est possible.",
+ "text.autoconfig.yungsmenutweaks-fabric-1_20_1.option.yungsMenuTweaks.enableBackgroundTexture.@Tooltip[1]": "La texture utilisée est définie par l'option de texture d'arrière-plan personnalisée ci-dessous.",
+ "text.autoconfig.yungsmenutweaks-fabric-1_20_1.option.yungsMenuTweaks.enableMouseScrollOnSliders": "La molette de la souris agit sur les curseurs",
+ "text.autoconfig.yungsmenutweaks-fabric-1_20_1.option.yungsMenuTweaks.enableMouseScrollOnSliders.@Tooltip[0]": "Permet d'utiliser la molette de la souris pour modifier les options à curseur",
+ "text.autoconfig.yungsmenutweaks-fabric-1_20_1.option.yungsMenuTweaks.enableMouseScrollOnSliders.@Tooltip[1]": "lorsque le pointeur survole le curseur.",
+ "text.autoconfig.yungsmenutweaks-fabric-1_20_1.option.yungsMenuTweaks.enableRightClickCycleButton": "Le clic droit inverse les boutons à choix multiples",
+ "text.autoconfig.yungsmenutweaks-fabric-1_20_1.option.yungsMenuTweaks.enableRightClickCycleButton.@Tooltip": "Permet de faire défiler certains boutons à l'envers avec un clic droit.",
+ "text.autoconfig.yungsmenutweaks-fabric-1_20_1.title": "YUNG's Menu Tweaks"
+}

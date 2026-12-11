@@ -1,0 +1,20 @@
+{
+ "config.citresewn.broken_paths.title": "Autoriser les chemins invalides dans les packs de ressources",
+ "config.citresewn.broken_paths.tooltip": "Permet le chargement des packs contenant des chemins de ressources illégaux.\nPeut causer des problèmes !",
+ "config.citresewn.cache_ms.ticks.0": "TEMPS RÉEL",
+ "config.citresewn.cache_ms.ticks.1": "À CHAQUE TICK",
+ "config.citresewn.cache_ms.ticks.any": "TOUS LES %s TICKS",
+ "config.citresewn.cache_ms.title": "Cache",
+ "config.citresewn.cache_ms.tooltip": "Fréquence d'actualisation du cache des CIT.\nDes valeurs élevées améliorent les performances.\nDes valeurs basses actualisent les CIT plus vite.\nTEMPS RÉEL supprime entièrement le cache,\n les objets vérifiant leurs CIT à chaque image.",
+ "config.citresewn.citenchantment_scroll_multiplier.title": "CIT d'enchantement : multiplicateur de défilement",
+ "config.citresewn.citenchantment_scroll_multiplier.tooltip": "Multiplicateur général de la vitesse de défilement des textures de lueur ajoutées par les CIT d'enchantement.",
+ "config.citresewn.enabled.title": "Activé",
+ "config.citresewn.enabled.tooltip": "Indique si CIT Resewn charge et injecte les CIT des packs de ressources",
+ "config.citresewn.mute_errors.title": "Masquer les erreurs de chargement",
+ "config.citresewn.mute_errors.tooltip": "Indique si CIT Resewn doit s'abstenir de consigner les erreurs de CIT",
+ "config.citresewn.mute_warns.title": "Masquer les avertissements de chargement",
+ "config.citresewn.mute_warns.tooltip": "Indique si CIT Resewn doit s'abstenir de consigner les avertissements de CIT",
+ "config.citresewn.title": "Configuration de CIT Resewn",
+ "pack.incompatible.broken_paths": "(Contient des chemins invalides)",
+ "pack.incompatible.confirm.broken_paths": "Ce pack contient des chemins invalides et sa prise en charge pourrait être supprimée à l'avenir. Contactez l'auteur du pack pour retirer cet avertissement. (~ CIT Resewn)"
+}

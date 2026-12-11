@@ -1,0 +1,9 @@
+{
+ "ftbteams.gui.create_party": "Description",
+ "ftbteams.gui.party_description": "Description",
+ "ftbteams.party_api_only": "Dans ce modpack, vous ne pouvez pas créer directement d'équipes de groupe !",
+ "ftbteams.privacy_mode.public": "Publique",
+ "ftbteams.team_already_exists": "Le nom de l'équipe est trop court ! (doit être >=3 à caractères)",
+ "ftbteamsconfig.ftbteams.description": "Description",
+ "key.categories.ftbteams": "FTB Teams"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Zone de gel",
+  "icon": "twilightforest:ice_bomb",
+  "category": "twilightdelight:effects",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cet effet protège le joueur de l'effet Givré et applique Givré V à tous les ennemis autour de vous, ce qui les immobilise efficacement.$(br2)La zone d'effet est signalée par des particules de flocons de neige."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:ice_bomb",
+      "text": "S'obtient avec les boissons et les desserts préparés avec une bombe de glace.$(br2)Si vous avez cet effet, vous pouvez geler les objets au sol autour de vous. Consultez JEI pour le thé glacé du glacier pour plus d'informations."
+    }
+  ]
+}

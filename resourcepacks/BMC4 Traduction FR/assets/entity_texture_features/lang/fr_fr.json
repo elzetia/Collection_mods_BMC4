@@ -1,0 +1,15 @@
+{
+ "config.entity_features.textures_main": "Textures",
+ "config.entity_texture_features.Debug_log_mode.chat": "Tchat",
+ "config.entity_texture_features.player_skin_editor.cape.etf": "ETF",
+ "config.entity_texture_features.player_skin_editor.cape.minecraftcapes": "minecraftcapes.net",
+ "config.entity_texture_features.player_skin_editor.cape.none": "Vanilla",
+ "config.entity_texture_features.player_skin_editor.cape.optifine": "OptiFine",
+ "config.entity_texture_features.property_explanation.resourcepack": "Packs de ressources\nTeste chacun des noms de packs de ressources chargés\n§aresourcepack.<n>=<resourcepack_list|regex|pattern>",
+ "config.entity_texture_features.property_explanation.usingShaders": "Utilisation de shaders\nSi des shaders Iris sont utilisés ou non\n§ausingShaders.<n>=<true/false>",
+ "config.entity_texture_features.render_layer.end": "L'End",
+ "config.entity_texture_features.transparent_skins.vanilla": "Désactivé",
+ "config.entity_texture_features.warn.ebe.text.1": "Enhanced Block Entities",
+ "config.entity_texture_features.warn.figura.text.1": "Figura",
+ "config.entity_texture_features.warn.quark.text.3": "Quark"
+}

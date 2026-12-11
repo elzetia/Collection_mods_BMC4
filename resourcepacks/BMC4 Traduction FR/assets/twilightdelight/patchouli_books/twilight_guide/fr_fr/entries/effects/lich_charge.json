@@ -1,0 +1,16 @@
+{
+  "name": "Charge de liche",
+  "icon": "twilightdelight:chaos_ink_drink",
+  "category": "twilightdelight:effects",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cet effet restaure lentement la durabilité des sceptres de liche dans votre barre d'action et votre main secondaire. Les sceptres avec une durabilité maximale plus élevée se rechargent plus vite."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightdelight:chaos_ink_drink",
+      "text": "S'obtient avec la boisson d'encre du chaos, le bouillon d'os de sorcellerie, le parchemin de gâteau magique et le bol de ragoût du chaos."
+    }
+  ]
+}

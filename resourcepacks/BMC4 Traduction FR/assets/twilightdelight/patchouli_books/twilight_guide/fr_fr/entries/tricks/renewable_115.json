@@ -1,0 +1,16 @@
+{
+  "name": "Obtenir l'Expérience 115",
+  "icon": "twilightforest:experiment_115",
+  "category": "twilightdelight:tricks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Vous pouvez récupérer l'Expérience 115 sur les gardes ghast du crépuscule, les petits ghasts du crépuscule et les ghasts, avec des chances variables."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:experiment_115",
+      "text": "Avec un couteau enchanté Toucher de soie, vous pouvez aussi découper des blocs d'Expérience 115 pour obtenir un morceau."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Obtenir du Tomahawk Smeak",
+  "icon": "twilightdelight:raw_tomahawk_smeak",
+  "category": "twilightdelight:tricks",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightdelight:raw_tomahawk_smeak",
+      "text": "Tuez un minotaure avec une hache de minotaure en diamant pour avoir une chance de récupérer du Tomahawk Smeak."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightdelight:raw_tomahawk_smeaxe",
+      "text": "Tuez un minoshroom de la même façon pour obtenir à coup sûr un Tomahawk Smeaxe. C'est à la fois un plat et une arme : il se manie comme un tomahawk pour 10 de dégâts, mais le combat ne l'use jamais. Chaque bouchée consomme une utilisation, et il ne reste qu'un os une fois terminé."
+    }
+  ]
+}

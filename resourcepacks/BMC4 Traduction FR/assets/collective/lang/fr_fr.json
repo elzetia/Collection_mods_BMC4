@@ -1,0 +1,14 @@
+{
+ "collective.collective.gui.biomes": "Biomes",
+ "collective.collective.gui.dimensions": "Dimensions",
+ "collective.collective.gui.hex": "Hex",
+ "collective.collective.gui.max": "max",
+ "collective.collective.gui.min": "min",
+ "collective.collective.gui.mods": "Mods",
+ "collective.compacthelpcommand.message.pagehelppage": "Page %1$s / %2$s, /help <page>",
+ "collective.dailyquests.introduction.description.introduction": "Introduction.",
+ "collective.pumpkillagersquest.gui.pumpkalibur": "Pumpkalibur",
+ "collective.seaworthyboats.tier.netherite": "Netherite",
+ "collective.voidvanguards.vanguard.name": "Avant-garde",
+ "collective.voidvanguards.voidborn.name": "Né du vide"
+}

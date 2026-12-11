@@ -1,0 +1,9 @@
+{
+ "config.kleeslabs.disabledCompat": "Compatibilité désactivée",
+ "config.kleeslabs.disabledCompat.tooltip": "ID des mods dont la compatibilité doit être désactivée.",
+ "config.kleeslabs.dumpSlabs": "Exporter les dalles (débogage)",
+ "config.kleeslabs.dumpSlabs.tooltip": "À des fins de développement. Mettez à true pour que KleeSlabs exporte la liste des objets contenant le mot « slab » dans leur nom au chargement du monde.",
+ "config.kleeslabs.mode": "Mode",
+ "config.kleeslabs.mode.tooltip": "Détermine si KleeSlabs doit se déclencher TOUJOURS, UNIQUEMENT_EN_SE_FAUFILANT ou UNIQUEMENT_SANS_SE_FAUFILER",
+ "config.kleeslabs.title": "KleeSlabs"
+}

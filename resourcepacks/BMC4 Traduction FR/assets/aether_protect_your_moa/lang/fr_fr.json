@@ -1,0 +1,16 @@
+{
+ "item.aether_protect_your_moa.diamond_moa_armor": "Armure de Moa en diamant",
+ "item.aether_protect_your_moa.golden_moa_armor": "Armure de Moa en or",
+ "item.aether_protect_your_moa.gravitite_moa_armor": "Armure de Moa en gravitite",
+ "item.aether_protect_your_moa.iron_moa_armor": "Armure de Moa en fer",
+ "item.aether_protect_your_moa.leather_moa_armor": "Armure de Moa en cuir",
+ "item.aether_protect_your_moa.zanite_moa_armor": "Armure de Moa en zanite",
+ "lore.item.aether_protect_your_moa.diamond_moa_armor": "Une pièce d'armure en diamant que votre Moa peut porter, offrant une forte protection.",
+ "lore.item.aether_protect_your_moa.golden_moa_armor": "Une pièce d'armure en or que votre Moa peut porter, offrant une protection correcte.",
+ "lore.item.aether_protect_your_moa.gravitite_moa_armor": "Une pièce d'armure en gravitite que votre Moa peut porter, offrant une forte protection et augmentant son nombre de sauts.",
+ "lore.item.aether_protect_your_moa.iron_moa_armor": "Une pièce d'armure en fer que votre Moa peut porter, offrant une certaine protection.",
+ "lore.item.aether_protect_your_moa.leather_moa_armor": "Une pièce d'armure en cuir teignable que votre Moa peut porter, offrant une faible protection.",
+ "lore.item.aether_protect_your_moa.zanite_moa_armor": "Une pièce d'armure en zanite que votre Moa peut porter, offrant une certaine protection.",
+ "pack.aether_protect_your_moa.mod.description": "Ressources de The Aether: Protect Your Moa",
+ "subtitles.aether_protect_your_moa.entity.moa.chest": "Le coffre du Moa s'équipe"
+}

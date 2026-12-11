@@ -1,0 +1,8 @@
+{
+ "embeddium.conflicting_mod": "Embeddium a détecté la présence de mods connus pour causer des problèmes d'affichage ou des plantages. Il est recommandé de les désinstaller. Voir la liste ci-dessous.",
+ "embeddium.options.added_by_mod_string": "Ajouté par le mod : %s",
+ "embeddium.options.fullscreen.resolution.tooltip": "Contrôle la résolution du jeu en mode plein écran.",
+ "embeddium.options.use_quad_normals_for_lighting.name": "Utiliser l'ombrage précis des quads",
+ "embeddium.options.use_quad_normals_for_lighting.tooltip": "Si activé, Embeddium appliquera l'ombrage aux faces de blocs non vanilla selon leur véritable orientation, et non selon leur axe aligné. Cela peut améliorer la qualité de l'éclairage lorsque le pipeline de lumière expérimental de Forge est désactivé (ce qui est recommandé pour de meilleures performances).\n\nSans effet si le pipeline de lumière expérimental est activé.",
+ "embeddium.search_bar_empty": "Rechercher des options..."
+}

@@ -1,0 +1,12 @@
+{
+ "emi.category.justenoughbreeding.transformation": "Transformation",
+ "option.justenoughbreeding.decrease_scale": "Réduire l'échelle",
+ "option.justenoughbreeding.hide_options": "Masquer les options",
+ "option.justenoughbreeding.increase_scale": "Augmenter l'échelle",
+ "option.justenoughbreeding.move_down": "Monter en bas",
+ "option.justenoughbreeding.move_left": "Déplacer vers la gauche",
+ "option.justenoughbreeding.move_right": "Déplacer vers la droite",
+ "option.justenoughbreeding.move_up": "Monter en haut",
+ "option.justenoughbreeding.show_options": "Afficher les options",
+ "translation.justenoughbreeding.transformation": "Transformation"
+}

@@ -1,0 +1,6 @@
+{
+ "key.category.minecraft.text.entityculling.title": "EntityCulling",
+ "text.entityculling.solidLeaves": "Feuilles pleines",
+ "text.entityculling.solidLeaves.tooltip": "Si activé, les feuilles sont traitées comme solides pour l'occlusion. Cela peut améliorer les performances dans les forêts, mais causer des défauts visuels. Utile si « Feuilles transparentes » est désactivé, ou avec un pack de ressources de feuillages denses.",
+ "text.entityculling.title": "EntityCulling"
+}

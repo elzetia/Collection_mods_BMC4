@@ -1,0 +1,7 @@
+{
+ "fabric-registry-sync-v0.unknown-remote.footer": "Et %d de plus...",
+ "fabric-registry-sync-v0.unknown-remote.subtitle.1": "Cela est généralement causé par un ensemble de mods différent entre le client et le serveur.",
+ "fabric-registry-sync-v0.unknown-remote.subtitle.2": " Consultez les journaux du client pour plus de détails.\nLes espaces de noms d'entrées de registre suivants peuvent être concernés :\n\n",
+ "fabric-registry-sync-v0.unknown-remote.title.plural": "%d entrées de registre inconnues de ce client ont été reçues.\n",
+ "fabric-registry-sync-v0.unknown-remote.title.singular": "Une entrée de registre inconnue de ce client a été reçue.\n"
+}

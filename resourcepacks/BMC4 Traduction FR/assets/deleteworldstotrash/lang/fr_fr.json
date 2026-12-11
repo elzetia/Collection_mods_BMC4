@@ -1,0 +1,9 @@
+{
+ "deleteworldstotrash.selectWorld.deleteButton": "Déplacer vers %s",
+ "deleteworldstotrash.selectWorld.deleteFailure": "Échec du déplacement vers %s",
+ "deleteworldstotrash.selectWorld.deleteWarning": "« %s » sera déplacé vers %s, afin que vous puissiez le restaurer plus tard si nécessaire.",
+ "deleteworldstotrash.selectWorld.recycleBin": "corbeille",
+ "deleteworldstotrash.selectWorld.recycleBinButton": "Corbeille",
+ "deleteworldstotrash.selectWorld.trash": "poubelle",
+ "deleteworldstotrash.selectWorld.trashButton": "Poubelle"
+}

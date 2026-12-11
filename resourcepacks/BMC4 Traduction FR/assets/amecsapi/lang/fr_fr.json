@@ -1,0 +1,12 @@
+{
+ "amecsapi.modifier.alt": "Alt",
+ "amecsapi.modifier.alt.short": "Alt",
+ "amecsapi.modifier.control": "Contrôle",
+ "amecsapi.modifier.control.short": "Ctrl",
+ "amecsapi.modifier.shift": "Maj",
+ "amecsapi.modifier.shift.short": "Maj",
+ "key.amecsapi.mouse.scroll.down": "Défilement vers le bas",
+ "key.amecsapi.mouse.scroll.left": "Défilement vers la gauche",
+ "key.amecsapi.mouse.scroll.right": "Défilement vers la droite",
+ "key.amecsapi.mouse.scroll.up": "Défilement vers le haut"
+}

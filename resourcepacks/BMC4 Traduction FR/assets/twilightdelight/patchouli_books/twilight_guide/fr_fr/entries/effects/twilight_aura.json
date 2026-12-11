@@ -1,0 +1,16 @@
+{
+  "name": "Aura du crépuscule",
+  "icon": "twilightdelight:twilight_cake",
+  "category": "twilightdelight:effects",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Une fois par seconde, cet effet transforme au hasard une créature ordinaire autour de vous en son équivalent du crépuscule, selon les recettes de poudre de transformation de la Forêt du Crépuscule.$(br2)Les créatures transformées sont marquées afin de ne jamais être retransformées. La zone d'effet est signalée par des particules de portail."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightdelight:twilight_cake",
+      "text": "S'obtient avec le gâteau du crépuscule et ses parts."
+    }
+  ]
+}

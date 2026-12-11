@@ -1,0 +1,9 @@
+{
+ "Use /locate structure betterdeserttemples:desert_temple instead!": "Utilisez plutôt /locate structure betterdeserttemples:desert_temple !",
+ "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.applyMiningFatigue": "Appliquer la fatigue de minage",
+ "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.applyMiningFatigue.@Tooltip[0]": "Détermine si la fatigue de minage est appliquée aux joueurs dans le temple",
+ "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.applyMiningFatigue.@Tooltip[1]": "tant qu'il n'a pas encore été vidé.",
+ "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.disableVanillaPyramids": "Désactiver les pyramides de Minecraft",
+ "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.disableVanillaPyramids.@Tooltip": "Détermine si les pyramides du désert de Minecraft doivent être désactivées.",
+ "text.autoconfig.betterdeserttemples-fabric-1_20.title": "YUNG's Better Desert Temples"
+}

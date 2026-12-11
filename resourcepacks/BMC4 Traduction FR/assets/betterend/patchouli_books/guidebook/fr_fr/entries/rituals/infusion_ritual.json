@@ -1,0 +1,64 @@
+{
+  "name": "Rituel d'infusion",
+  "icon": "betterend:infusion_pedestal",
+  "read_by_default": true,
+  "category": "betterend:rituals",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Infusez des objets avec la puissance des éléments."
+    },
+    {
+      "type": "crafting",
+      "title": "Préparation de la structure",
+      "text": "Tout d'abord, vous devez fabriquer un $(bold)piédestal d'infusion$() et 8 piédestaux de $(bold)n'importe quel$() autre type.",
+      "recipe": "betterend:infusion_pedestal"
+    },
+    {
+      "type": "image",
+      "text": "Ensuite, placez le piédestal d'infusion au centre et les autres piédestaux autour.",
+      "border": true,
+      "images": [
+        "betterend:textures/images/infusion_ritual/infusion_ritual_start.png",
+        "betterend:textures/images/infusion_ritual/infusion_ritual_full.png"
+      ]
+    },
+    {
+      "type": "image",
+      "title": "Infusion",
+      "text": "Lorsque la structure du rituel est prête, vous pouvez commencer l'infusion.",
+      "border": false,
+      "images": [
+        "betterend:textures/images/infusion_ritual/ritual_structure.png"
+      ]
+    },
+    {
+      "type": "image",
+      "text": "Placez l'ingrédient principal sur le $(bold)piédestal d'infusion$() et les catalyseurs sur les autres.",
+      "border": false,
+      "images": [
+        "betterend:textures/images/infusion_ritual/ritual_ready.png"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Vous pouvez consulter les recettes dans $(l:https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items)REI$(/l).$(br2)Pour lancer l'infusion, placez simplement l'ingrédient principal en dernier ou faites un clic droit sur le $(bold)piédestal d'infusion$()."
+    },
+    {
+      "type": "image",
+      "text": "Ensuite, vous devez attendre que le rituel soit terminé.",
+      "border": false,
+      "images": [
+        "betterend:textures/images/infusion_ritual/ritual_started.png"
+      ]
+    },
+    {
+      "type": "image",
+      "text": "Puis récupérez le résultat.",
+      "border": false,
+      "images": [
+        "betterend:textures/images/infusion_ritual/ritual_finished.png"
+      ]
+    }
+  ]
+}

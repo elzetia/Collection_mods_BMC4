@@ -1,0 +1,9 @@
+{
+ "gui.tips.list.config": "Configuration",
+ "tipsmod.tip.enderman_projectiles": "Les Endermen ne peuvent pas être touchés par des projectiles.",
+ "tipsmod.tip.endermites": "Il y a une petite chance qu'un Endermite apparaisse lorsqu'une perle de l'Ender atterrit.",
+ "tipsmod.tip.locked_repeaters": "Les répéteurs peuvent être verrouillés et maintenus dans leur état en alimentant leurs côtés avec un autre répéteur.",
+ "tipsmod.tip.sheared_cave_vines": "Vous pouvez tondre les extrémités des lianes des cavernes pour les empêcher de pousser.",
+ "tipsmod.tip.shears_dispenser": "Vous pouvez placer des cisailles dans un distributeur pour tondre les moutons.",
+ "tipsmod.tip.water_doors": "Vous pouvez placer une porte sous l'eau pour créer une poche d'air."
+}

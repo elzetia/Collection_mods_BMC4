@@ -1,0 +1,22 @@
+{
+ "advancements.pet_cemetery.nether.cured_zombie_pet.description": "Affaiblissez puis soignez un zombie de compagnie",
+ "advancements.pet_cemetery.nether.cured_zombie_pet.title": "Vétérinaire de zombies",
+ "advancements.pet_cemetery.nether.respawn_pet.description": "Faites réapparaître un animal de compagnie avec un collier d'animal sur une ancre de réapparition",
+ "advancements.pet_cemetery.nether.respawn_pet.title": "Frankenweenie",
+ "advancements.pet_cemetery.nether.respawn_zombie_pet.description": "Faites réapparaître un zombie de compagnie en squelette",
+ "advancements.pet_cemetery.nether.respawn_zombie_pet.title": "Faucheuse",
+ "entity.pet_cemetery.skeleton_cat": "Chat squelette",
+ "entity.pet_cemetery.skeleton_parrot": "Perroquet squelette",
+ "entity.pet_cemetery.skeleton_wolf": "Loup squelette",
+ "entity.pet_cemetery.zombie_cat": "Chat zombie",
+ "entity.pet_cemetery.zombie_parrot": "Perroquet zombie",
+ "entity.pet_cemetery.zombie_wolf": "Loup zombie",
+ "item.pet_cemetery.pet_collar": "Collier d'animal",
+ "item.pet_cemetery.skeleton_cat_spawn_egg": "Œuf d'apparition de chat squelette",
+ "item.pet_cemetery.skeleton_parrot_spawn_egg": "Œuf d'apparition de perroquet squelette",
+ "item.pet_cemetery.skeleton_wolf_spawn_egg": "Œuf d'apparition de loup squelette",
+ "item.pet_cemetery.zombie_cat_spawn_egg": "Œuf d'apparition de chat zombie",
+ "item.pet_cemetery.zombie_parrot_spawn_egg": "Œuf d'apparition de perroquet zombie",
+ "item.pet_cemetery.zombie_wolf_spawn_egg": "Œuf d'apparition de loup zombie",
+ "tooltip.pet_cemetery.baby": "Bébé"
+}

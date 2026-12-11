@@ -1,0 +1,6 @@
+{
+ "iris_search.option_search.jump_hint": "Ctrl+clic pour ouvrir le menu",
+ "iris_search.option_search.tip.changed": "§7Astuce : §r§e*§r n'affiche que les options modifiées - §e*§remissive",
+ "iris_search.option_search.tip.jump": "§7Astuce : §r§eCtrl+clic§r sur un résultat pour accéder à son menu",
+ "iris_search.option_search.tip.menu": "§7Astuce : §r§ename:§r recherche dans un menu - §ewater:§r foam"
+}

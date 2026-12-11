@@ -1,0 +1,16 @@
+{
+  "name": "Zone de feu",
+  "icon": "twilightforest:torchberries",
+  "category": "twilightdelight:effects",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cet effet empêche le joueur de s'enflammer et enflamme tous les ennemis autour de vous. Notez que cet effet ne vous protège pas des dégâts de feu.$(br2)La zone d'effet est signalée par des particules de flammes."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:torchberries",
+      "text": "S'obtient avec les boissons et les desserts préparés avec des baies-torches"
+    }
+  ]
+}

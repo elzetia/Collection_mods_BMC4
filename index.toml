@@ -1,0 +1,1089 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/atelier-des-golems-0.8.5-forge-1.20.1.jar"
+hash = "934ecfd74d30d4921b7acc055b5c4b092479f77e128933d9c40dcb596b7fb91c"
+
+[[files]]
+file = "mods/bmc4_filets-1.0.0.jar"
+hash = "7d45efa112acd568a2931b5825f46baeb2d49bfaa9cc986f1d94dfd1493fd04d"
+
+[[files]]
+file = "mods/fastrecipebook-1.0.1.jar"
+hash = "31371ac1a8039319742599ffa78b374a839bfde79b4e15a7b3602c70a3297c29"
+
+[[files]]
+file = "mods/journalbmc-1.2.0-forge-1.20.1.jar"
+hash = "2c0bf5d21e51e1accd43b4ce9fe4ba6b2f4260de6f060770e2a51dac906f55f0"
+
+[[files]]
+file = "mods/livrereseau-1.0.0.jar"
+hash = "a46fc24ad90aa3bc6f69e0748568cd810cfe801afcf27db2655f7180b90ca7f6"
+
+[[files]]
+file = "mods/marmitereseau-1.0.0.jar"
+hash = "64a1212ef833f8afd76c3a9f1553fd00a5ce1775378de47a59e672073bff7c4c"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/adorabuild_structures/lang/fr_fr.json"
+hash = "747f7e068624ffceac98b325492473ff41af8664cca74043753104beb39a06ab"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/advancednetherite/lang/fr_fr.json"
+hash = "2251a5e5e7bb0869a93504f2d80eefc92a3eec6d29282b0799fac7f7f8915277"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/aether/lang/fr_fr.json"
+hash = "5ebc9abd32b502ecd1ba25150ba2087635df6b2bd61b7cd02821067ba7333cd8"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/aether_emissivity/lang/fr_fr.json"
+hash = "2e4562597bdde522201550956e506bc5632ef1f3ad7a20e8239a7316f3d7b1ee"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/aether_enhanced_extinguishing/lang/fr_fr.json"
+hash = "6dc1df8db05b878e53abe0e75f431d030030d1e9b7048ab74268e11d7522aa4c"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/aether_overworld_ores/lang/fr_fr.json"
+hash = "1d1760e05822b628b991b8d8d6e0654148bf7b1a7bcf631ac10533b453544a0b"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/aether_protect_your_moa/lang/fr_fr.json"
+hash = "23f4629b40ce4bf4f31c59721be9b8ec7f454a1c41352022043482d3928163eb"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/aether_redux/lang/fr_fr.json"
+hash = "1e2d416c2cbee92a0ff2f252f4384d26068f7cb0c0898ac1d86b18f65fbfc6d5"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/aether_treasure_reforging/lang/fr_fr.json"
+hash = "4129cfcb80569d138c9e55f84575e93724386c656176b996fe4df21f4bd415e3"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/alexsmobs/lang/fr_fr.json"
+hash = "2b0752826270edbaaa6b1dae03f784908bfc7d6415becf9b5d819b588ca490b1"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/amecsapi/lang/fr_fr.json"
+hash = "9b90e8fc661a84d2dfdd864b102b1f1f82d1141cd5e3492c7d82551d00c9d06a"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/amendments/lang/fr_fr.json"
+hash = "30b2f4d9c4079218505fba390ca9136916c50411497e5411ad3758a4758220f1"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/another_furniture/lang/fr_fr.json"
+hash = "395aa453031eff61d85731d5242f238696ce29b4a06dbf8c8e264d7b0eb71cec"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/ascended_quark/lang/fr_fr.json"
+hash = "a64734fe33cf55eb420da0ab1d0852a4aa6df6249b821090fc6a27e38b3b2eec"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/audio_improvements/lang/fr_fr.json"
+hash = "5b346ce204bcf516c3be59d50dff479f9cb35ea02850a1413af795910d815d32"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/autumnity/lang/fr_fr.json"
+hash = "5740ddb133571fa45121a428f9f9d86848286e823d8048d15ded2503492e663c"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/azurelib/lang/fr_fr.json"
+hash = "288d82656b1298cf8ac0262a2589de55eb74b19db0944263e0ab9d74bc0e73d7"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/baguettelib/lang/fr_fr.json"
+hash = "2d08a13142b49f27aea685430019366c084a518e4ca0e54c880bfc4cc4f6fb42"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/balm/lang/fr_fr.json"
+hash = "07ed00ac784072f4ad7cc0718780e79c6e43e53c7296f500ef4cf974940f6d35"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/barteringstation/lang/fr_fr.json"
+hash = "263768cc2e5f36ec87c8e1803bdcca8924a3cc45cb2152ce5bae483c8c2e89bc"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/bclib/lang/fr_fr.json"
+hash = "9c319d02ef53e9ae1b77e9715a9c01d89aafc0aa15f602ff8c44ab04026909ae"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/betteradvancements/lang/fr_fr.json"
+hash = "09330dfdfee978b5fcbb6a68db59609c24bde25794897d376b0e1ea0af0ad364"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/betterdeserttemples/lang/fr_fr.json"
+hash = "76dfc5da33baa21f5ec5eb9bc1a80c45514c3ae2080a1a4323beb6054fbc4971"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/betterdungeons/lang/fr_fr.json"
+hash = "2f3cdb1bff3b9fec2c94170135437bb1b2e48dda844d224462cfc6a8d5f312a2"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/betterend/lang/fr_fr.json"
+hash = "2d75bd6c18893d7f650d78b367272cd0e41308866b20a61f069d63ac3f4fbb4a"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/betterend/patchouli_books/guidebook/fr_fr/categories/biomes.json"
+hash = "38660710f0b0e35d21b7bef133b3b29effc24049109804cfed202c655e50d670"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/betterend/patchouli_books/guidebook/fr_fr/categories/crafting.json"
+hash = "9e7b70b27487656c47948a9367273db3bced3bcb79cbb371457b755a279552e0"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/betterend/patchouli_books/guidebook/fr_fr/categories/end_veil.json"
+hash = "c5eb6883a47b41d89859a590fbdf431f906fc81b59ebb28a1258381b723f68f2"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/betterend/patchouli_books/guidebook/fr_fr/categories/rituals.json"
+hash = "fc71c444c30ebf9e714bd03e8e1f959919b8ee2e03478ef15517af6999ea6435"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/betterend/patchouli_books/guidebook/fr_fr/entries/rituals/eternal_ritual.json"
+hash = "1b75b62c77eb89c41d5200730a8d26a160fb073c5bba9b9e9ea8d5730edb627e"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/betterend/patchouli_books/guidebook/fr_fr/entries/rituals/infusion_ritual.json"
+hash = "3413362ca8a1cd1561355b8b2efbea1b5d038a5d443b60ef60b1efde00ae8841"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/betterendisland/lang/fr_fr.json"
+hash = "2ab7222b01cd3ccf612b16dd739a7233bffa2d7483baddf0685a7b735e34c104"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/betterfortresses/lang/fr_fr.json"
+hash = "2674eb49d34d0637452dc5f4c2ac3c6de5836229c90d4234ea0982199023b0db"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/betterjungletemples/lang/fr_fr.json"
+hash = "ef6a60620ad845dcbb02a4208d4b9ab6a35a63fe1cb111c69aae0fb53cea4701"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/bettermenu/lang/fr_fr.json"
+hash = "579fc37082e15903ebe25f2b3b7fdd1ba46584115372c152a9607564c005186b"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/bettermineshafts/lang/fr_fr.json"
+hash = "639d4d3b8cb891c6e1af8cddd9367254a1c1d8a9076ed9754689aa4910559b33"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/bettermodsbutton/lang/fr_fr.json"
+hash = "ecfe8cb600b25c2faf95a4b1a96574d0f994e5e121c77b9803ae37f4549d8730"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/betternether/lang/fr_fr.json"
+hash = "08633c69bc63b26e3c322b1fa2c7c659f7aeb9fc4983e7e767a97e2ac04e2712"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/betteroceanmonuments/lang/fr_fr.json"
+hash = "c481f149eb6181cd8a5d5f7c31c42ab7a76c2e562e3f5b2c0e720ab9f1da4586"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/betterstrongholds/lang/fr_fr.json"
+hash = "ef34929ea0a2400fa8cf1001f5f64a6c21a121906795974f64c2ec3c3a36ba6d"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/betterwitchhuts/lang/fr_fr.json"
+hash = "161b909bf08e2137944873168d985018fde3bc8ae226222c22f3418b0fd0b067"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/betterworldloading20/lang/fr_fr.json"
+hash = "e1892e36068773f0943b5a2f3d0743ee709994d7abd8e50ef8b65e549d82af84"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/bhmenu/lang/fr_fr.json"
+hash = "99156f947cf59ad6af156627eac43e30a1a9df0255190f6dd24ae3e031cb5692"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/biomesoplenty/lang/fr_fr.json"
+hash = "e2d4641d42a8bd326e1b650ede30168f5ff4a62b6d48d4f0af11351b9da4d86d"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/blue_skies/lang/fr_fr.json"
+hash = "85da4f5e244b68e83a80e4fffab50a6e4fbc73c54bf0e90f0e1e824b7445bf16"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/blueprint/lang/fr_fr.json"
+hash = "bcb151a5fdbdc5c0c57b091d40b19debb62195e00d42d42c9f2835a74bfa8215"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/boatload/lang/fr_fr.json"
+hash = "648b680fc2dfdbdaa8063afc51edbe42e4a4a639952de2c6471342e2ee9a701b"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/bookshelf/lang/fr_fr.json"
+hash = "6bfdbc9a8c7a12b095829145e611ab461f41aae2cb2794eab6410b6dae246a00"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/bountiful/lang/fr_fr.json"
+hash = "27bcf2b65df8e8c2d846108e38e1802afa85660bc41ff3b8f0f722fd959d4f29"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/bygonenether/lang/fr_fr.json"
+hash = "aae047eb7420dc2167dede548f3d7d2872c99b60b4b2e5bc31374783fa21ba67"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/carryon/lang/fr_fr.json"
+hash = "86da2a93c6adf321b352485f76b5109ad5d007f6c5c5f8137f8223be8ffd9a37"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/cataclysm/lang/fr_fr.json"
+hash = "e9596a7c154e19615a716345594887839e1c1b25937b1b49897a9a963badb780"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/certain_questing_additions/lang/fr_fr.json"
+hash = "3932197a00b86ee5a8325d76f6ff3fe4350d5f95e86f0682ede1a23eda1d4289"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/charmofundying/lang/fr_fr.json"
+hash = "63ec4a43e1e21a71a11880ac5f8422b6917f2c2b396a60dcd5e84ac5bef06cb5"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/chat_heads/lang/fr_fr.json"
+hash = "5727e4526268871a869a974b205782769ab73a35b56508708ef048bfcfc66bba"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/chefsdelight/lang/fr_fr.json"
+hash = "93cec03786bd1db8b14f46b0b9f58ae83372830808af1b2ed411dd4b482404ee"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/chipped/lang/fr_fr.json"
+hash = "3d99cad03c00bca1ffdbb4a15c15d6c260d80ad135bce7c7261b321b3acad924"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/chunkactivitytracker/lang/fr_fr.json"
+hash = "2b839795f21cb02d77b005f70df423263af1b66a76854d52a37e4c16f00ee513"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/citadel/lang/fr_fr.json"
+hash = "4183143dea4e7034304016fdbe9dff7055846132697c4e3ee9d4f11f319ad27e"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/citresewn/lang/fr_fr.json"
+hash = "310b6c12d2294de7a2929f6389439d1ccb4c5fdc459b7bea75cc8f502297238c"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/clientsort/lang/fr_fr.json"
+hash = "fddb625b7444cc366c4e627ba6d13b8163c8ea31a30e67abe75f415184af8682"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/climaterivers/lang/fr_fr.json"
+hash = "3cc682d040aacf9751083fda00e5f130983684c6cd662cc6fe1563740a21f50f"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/cloth-config2/lang/fr_fr.json"
+hash = "4be4d7456fa46feaec60e3ab23c6bbe5fec1bb0f2dbe91d21d51c049b68c5a1e"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/collective/lang/fr_fr.json"
+hash = "b8a81a8427b44652482af8381ce69dcba04c04655898b1b2f62f612a3d52544b"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/colorwheel/lang/fr_fr.json"
+hash = "207d4edb92db99b93261a6629d4d7a224652bd482d3974ac376d128579f97961"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/comforts/lang/fr_fr.json"
+hash = "aab0a0686d8a098f9a113d3554c45490848c402dcc19f1af9113015c6a22f09d"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/conjurer_illager/lang/fr_fr.json"
+hash = "c48acc6a7b200bbedaa22b29f080fe3ff4e38014d50207e8bc9986a2df22a384"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/continuity/lang/fr_fr.json"
+hash = "b81ef7d7cff3ed53e33d280e81e4c6873842e104c837ae7bd61f88e45d35d42c"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/crabbersdelight/lang/fr_fr.json"
+hash = "69dac0406e8b4d4a78886ca5221d4a4c5a864ef76ad25bc04723a3ec2ecd195b"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/crawlondemand/lang/fr_fr.json"
+hash = "80e64f13dcccbed59963cf7fbae5b4b12af29dda96d1f978f4804e91288fdf05"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/cristellib/lang/fr_fr.json"
+hash = "ec8595907b6e1b95eddfd250481f1401d1d182e784c0806286ce4c79fc080691"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/cumulus_menus/lang/fr_fr.json"
+hash = "ca861f3af59b0ef90a68fcd4a740e93bf323c8304e9c61ea0c5b9c2d973f8200"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/curios/lang/fr_fr.json"
+hash = "1c3d96b7fbe3489d3f65a948ae178ec55aae70cb821c1bad75ef4cbda1ad87c9"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/decorative_blocks/lang/fr_fr.json"
+hash = "eca618386508568b78303425f298fff1b3f381228b827e48e170c898748fae26"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/deep_aether/lang/fr_fr.json"
+hash = "1b9a4a1c739bd6b0d32e5806ddadb0e29a0faebfa9fef431689e1ec3954d5502"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/deeperdarker/lang/fr_fr.json"
+hash = "605baec50188ead1c861bf8746030e963f6e1452a45c387566cc76a7eae16269"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/deleteworldstotrash/lang/fr_fr.json"
+hash = "eb56a8a942154dca6cfc3d5dfcf457bf3acbd12c56096664be642f8cc522c686"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/delightful/lang/fr_fr.json"
+hash = "624537ab80f8ab0313963799ef6d793616dc95d1f260ffafedf069955b75e3ab"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/despawntweaks/lang/fr_fr.json"
+hash = "306cb58abcc685c434b5d54ddbdc6c4620c94099fdde0d8dcae8d50ea3e72354"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/diagonalwallfix/lang/fr_fr.json"
+hash = "254ab19de22f1e5187e6bb51fdd3822979c0e8b2dcc3bc180271e5fc06a110c0"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/distraction_free_recipes/lang/fr_fr.json"
+hash = "cd02306c793f24f7d922b2859049fe4a587882db5fdbd22888d87d1ef450e70b"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/doesittick/lang/fr_fr.json"
+hash = "1749907d0caf2f89c42521070d532e0f8656945a06c34ad1d5cb09f6f8b54f51"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/dragonloot/lang/fr_fr.json"
+hash = "178a59e3967e0a115eac8260b96f5f571fbf4e9b7ae597e3371d04a02016962e"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/dragonmounts/lang/fr_fr.json"
+hash = "43f171a2bf714aa8a61ee9bbf28a748199202dd7d15fd7dc14a037c670ed2335"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/drippyloadingscreen/lang/fr_fr.json"
+hash = "ee13226d65be7529e5f1b75a4a358fbbc2043d2c19da351f67ee777c04bbc38f"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/dungeons_arise/lang/fr_fr.json"
+hash = "2e0f59e2ea71aa88d98cd9003497fb0dfae26594b95b38c34ace433e01bfb352"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/easyanvils/lang/fr_fr.json"
+hash = "a034e8b0a4d4564a9dc9fd4ea557e4058da063f2792fb8d965f383910e888a84"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/easydisenchanting/lang/fr_fr.json"
+hash = "2b1f8f063fcb50ea5eaf8e65305d2dc9c5fa8a90fb882ea842799aa21b823c43"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/easymagic/lang/fr_fr.json"
+hash = "f024f57174c31fcee8e34238f4ea9afe685bd1d939d05820d1dbee399f8790f4"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/elevatorid/lang/fr_fr.json"
+hash = "8d7de1ae28f37f1c437ddbaddd137e58f268537798904c0840dcedae6832cb47"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/embeddium/lang/fr_fr.json"
+hash = "5c355a21f05bbc922e74a76da495697944186f52f1dda6d021c9b25a1c434806"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/enchdesc/lang/fr_fr.json"
+hash = "d5e183dd23bdd458cb4ecebeaa8ec2240c33d5e7eef38e415283dc5dbc1357a3"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/endersdelight/lang/fr_fr.json"
+hash = "70b6f78b2a61bca74bde3dc11e981f7f99a3ca00a462a4ce94480443a20894b8"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/entity_model_features/lang/fr_fr.json"
+hash = "1983d59c30deadd7195022ae1509fa7af79f1f1a5ea19435d1834f0710b57714"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/entity_texture_features/lang/fr_fr.json"
+hash = "33c9ef3f298a3c6cdae9040469a069acb9aa7d02bf1a47f1a75eec1de123fae3"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/entityculling/lang/fr_fr.json"
+hash = "1bd1b6412fc39ad34103a0486e207cc122b5784ab07f30f6cae375947bc372af"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/euphoria_patcher/lang/fr_fr.json"
+hash = "b3a073e3b886086757fb91370578420640e321f48a099ca2756d41eca2bd1379"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/everycomp/lang/fr_fr.json"
+hash = "1c50c878eba8f97bea513cb416b0af957173f98b4438eb179c5a2f9fecf52bd7"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/extra_compat/lang/fr_fr.json"
+hash = "a9589711518d7ab8af0ea1f6e79c356304fa9e2c0e229044aa568e55c678b5d7"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/fabric-registry-sync-v0/lang/fr_fr.json"
+hash = "d778f8fc8e84d66d2d2298cb5b4de59d344e03b271c7f255c0c117d2605d55b7"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/fabric-resource-loader-v0/lang/fr_fr.json"
+hash = "9d5e7e86c939176ab226d1b28a41f53879ea88551c47e54742cc8548dcf9440a"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/fabric/lang/fr_fr.json"
+hash = "802466592353b9b3c0ccc4925820eaeaaf4fc130c0ae9ac351c60d7f0f8617a8"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/fallingtree/lang/fr_fr.json"
+hash = "5cee8646e73bff0feae825bac2e7d2d64f9cc9ff058a324fea0c6611709b462c"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/fancymenu/lang/fr_fr.json"
+hash = "8a353e3c88f240c9db593b01694df5b29f27828188c7a66a5026b59558694018"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/farmersdelight/lang/fr_fr.json"
+hash = "737370aa57a93a56eb4407259c97d050c02ed7954d982bc1181f4b85a6d3916f"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/fastpaintings/lang/fr_fr.json"
+hash = "e2efdc51aac26ddc2a255f6cb618052a04d51f4318831aea16e433df5326f7b1"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/flib/lang/fr_fr.json"
+hash = "580826ce5f52a4354f008be54f7210b9743ced9fe0e1ffd682b7b285e235152d"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/forgeconfigscreens/lang/fr_fr.json"
+hash = "bbfffb0d22a42c52efe9e58f0d71078d010693f9fcdb720eba7d96464695a9e8"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/formations/lang/fr_fr.json"
+hash = "a2f88015db993225e3958c2b488bc3ee4219504d6a0de131e81b51c4023063c6"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/framework/lang/fr_fr.json"
+hash = "616e094177e417aec89b701190657d6d807a91991904b2ad5177e2d4a0fc6b1f"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/friendsandfoes/lang/fr_fr.json"
+hash = "ae66a045d070fb7f5d5f4ca081078bc21e94992275dd0920951bc32dd69e4646"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/ftbfiltersystem/lang/fr_fr.json"
+hash = "49b62d7b61e2dcdd5a8b581224c170c33bfc14ccc448a4043c28dc5ad92d5757"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/ftblibrary/lang/fr_fr.json"
+hash = "8319b2c66cda8a83b7aeff3ef9035804d36e88d2269af79f28582970b70713f1"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/ftbquests/lang/fr_fr.json"
+hash = "d4cbd05bdf5e29ee5d8c17161d5832e0b7186a2907fc276505b9a6131d67b180"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/ftbteams/lang/fr_fr.json"
+hash = "74806a2ca813cf88712560d2a182c5daef1101cb1d3f24c6fe60c614a9cc8dbd"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/fzzy_config/lang/fr_fr.json"
+hash = "b3509ebd6be2b09520e4cac86bbf6179032d0c06bd8aabbea728b2e6924af1b4"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/gallery/lang/fr_fr.json"
+hash = "886ad5ba513ccd44fef5bc266ae77055879debda530f8d64c01cebaec8ab0643"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/galosphere/lang/fr_fr.json"
+hash = "89b4b575f648c1be6ddd60cd2106e1075259df088c38245fc7ea395a4e8d340f"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/gardens_of_the_dead/lang/fr_fr.json"
+hash = "b747fb8f1f4eda65c2311010c27e5dd05fe4c19b9c1bad169e066ab5f3dfe396"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/geckolib/lang/fr_fr.json"
+hash = "0e30ca6e04dd11c49162f3425d1adc13eb3712c75f2d7adba9ede4286ac197d2"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/glow_up/lang/fr_fr.json"
+hash = "dd1395a1873cc30d7eafe3f78f48774f856af3e58e9d3e739bda3fc873f7f046"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/gnetum/lang/fr_fr.json"
+hash = "7a62a4d6685970024dae8019fd08cb576401d326b37caef6c5dee3f73ff65975"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/goblintraders/lang/fr_fr.json"
+hash = "6042dc74547c30adb5cf67823da422cad82ca8ff0f83cf51c4936dfbdcee0650"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/guardvillagers/lang/fr_fr.json"
+hash = "f658759a7e756acdd4174f5a5f934625268354a224842d2ea1ffbf2913a2fbac"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/handcrafted/lang/fr_fr.json"
+hash = "5f5b2491a07997946d57453be75cb30d6197ede14fd0adacdc16172999f8f7e0"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/hapi/lang/fr_fr.json"
+hash = "025b37563ebdc56bba64a449955cba84b0b0189096c694a00bc666b04dbf3cd0"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/hearth_and_home/lang/fr_fr.json"
+hash = "3ac08d10d5f97d399194ace8b69b313b4aea7130e5529ef4c38b00d24470aead"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/hearthandharvest/lang/fr_fr.json"
+hash = "0004d2beaf9aa194fe1b4864dc037c11055e0500a57d9dce5aa3cf5ef3ecc7d7"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/hybrid_aquatic/lang/fr_fr.json"
+hash = "80b5bb6bc08ea9fb060c66a2a8d4f29d938d4fdd785448124af24384ae908b45"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/hybrid_birds/lang/fr_fr.json"
+hash = "969537fa731dc8104cd509db81a23e911cf6f003523d3c9bb64b65a9c9865bdb"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/hybrid_delights/lang/fr_fr.json"
+hash = "5f538de736c32bf0c11bf33b521b152711bd08e0b9e2ea33aa5ef5fb34d9b011"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/illagerinvasion/lang/fr_fr.json"
+hash = "22a04306693e6a22adb33db0fa1cf4d60a76e60d6338787ac1d6e28999204f7d"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/immersivelanterns/lang/fr_fr.json"
+hash = "888c69e868b6e266b0cca2e310c7a8c74f0cc5b79f88e49a14908ac13c61d0e7"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/incubation/lang/fr_fr.json"
+hash = "5e3843ad4b2d2d0f92ec337a1518910ef63e82dbebe63e976dec83a714e267f1"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/inmis/lang/fr_fr.json"
+hash = "aacaa659a39e1669790a321204bbc95694b3e02619b1739e063775648febcaa4"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/iris/lang/fr_fr.json"
+hash = "39e949f9e41c66211590c614dc1bc507a41bb2ac004f7df53e063270d1fbfa30"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/iris_search/lang/fr_fr.json"
+hash = "ab8984aa9816eb317b513ed7b72f65b48f1d30ab71fe2c489267ec1f7cd49dde"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/itemfilters/lang/fr_fr.json"
+hash = "1c97744bf61d0d0bb21e9992dd2f9d354d6dcf6039e45dc6f38c96019f8a8758"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/jade/lang/fr_fr.json"
+hash = "8e5e68546868270ebdfef4f7abf3a175ec0103c5b3e3857fc6831bb23cd66f2e"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/jadeaddons/lang/fr_fr.json"
+hash = "1d64818a64db8bb876b10d401ccbce62c4258378990279187185c2cffcdcc853"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/jei/lang/fr_fr.json"
+hash = "ae7c3535aaebaa6c7a592d5b8ae6f72fab3b280914789c5f814883754edfa3ce"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/jeresources/lang/fr_fr.json"
+hash = "8f2ee3ec89adb09ce51b64a5e62e2bb83a37288b20e8b1d394fcdc5d5c98dd75"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/justenoughbreeding/lang/fr_fr.json"
+hash = "ef4a740a4ef3701e590d6fbf4bd1842b1ca06f67bdf194008dbc783f8f9ac9b0"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/justenoughprofessions/lang/fr_fr.json"
+hash = "36340b513f45e615d59411bb598d70caa2f9b58ec7d5fda1f73bd93e0162ac3b"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/justzoom/lang/fr_fr.json"
+hash = "eded3bc809546f2395280b6f3a732dde0ac2665ddf77ca59680ba640d56b7943"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/kiwi/lang/fr_fr.json"
+hash = "e874262609ed980e069f5e2e68ac92df9e739b12c7a88ecac6b782bea376ecbb"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/kleeslabs/lang/fr_fr.json"
+hash = "cfaf398c058c3358857117b544d08210b99a2ea019de2f8bec017c862344d496"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/leaderboards/lang/fr_fr.json"
+hash = "94f3d1923ffd455c14ccca1dfc5d0e3606e69dec80b58408481c87c94f6ef6c6"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/lionfishapi/lang/fr_fr.json"
+hash = "60e2f7165b932334d8f2e612941b63372e5bf30b1110b469f9624758e5f3df28"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/lost_aether_content/lang/fr_fr.json"
+hash = "4e3566d6261d33343016b6035c3a43af1fb3f118ccb123cabac2b7539718c714"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/magnumtorch/lang/fr_fr.json"
+hash = "71753410b9f5419db253a56e6e5119083ffef1f6704fa610ef179df5a0080e45"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/mapdistancefix/lang/fr_fr.json"
+hash = "387b4c38b2ac97be2814230b22fe9e10a57ce16f24b321bf2e4c60b8f6e08e75"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/mediumcore/lang/fr_fr.json"
+hash = "61aa3748b07fa78b44e677c67a0098ea9d55e11ea14634cdb3e1537b0ad8f745"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/memorysettings/lang/fr_fr.json"
+hash = "ed9e0f98b8884fae7a691e038360482d2d698825e77ea715cfe52deb233c7987"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/mes/lang/fr_fr.json"
+hash = "e5b5c3e746d4a3114f0ae3663f7f64fb2e337d01e8eec20b3d291b58ea1cf8d1"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/mezz_config/lang/fr_fr.json"
+hash = "5430086aaeb725d829db7e48860590637824b4632f5b31e4c1ce5b8c72d81277"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/midnightlib/lang/fr_fr.json"
+hash = "f3915e886246acb1fb1530983ceabc6a0fee953fa5860fb2c65deb16f028fd32"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/mindfuldarkness/lang/fr_fr.json"
+hash = "b373f4c9a04be8cb3b71f8f1150bdf17c20e0f15936c94cadbcf30c59dd28163"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/minecraft/lang/fr_fr.json"
+hash = "60ecf1c1507813b023e188fa975ae8864530edee3b321dbeb8b7dc4ce93bda4a"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/mmv/lang/fr_fr.json"
+hash = "114107873fb407b4df25eb010d6c13c969ecd467adb7f1e828664e19d15d6509"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/mns/lang/fr_fr.json"
+hash = "4ffc0523e9e7dcb4ab7568f91c2398151b8412cd77e64a1d4e2c3fed22e67c58"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/modernfix/lang/fr_fr.json"
+hash = "939509109f7492a2db5e4b8a2210a24fcc8800bb04f565b365aab9ab889a8b54"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/modpack-update-checker/lang/fr_fr.json"
+hash = "82b3794f7180fbf4a3a64d0ea35760e99cdda8e65cf860bb5dc92813cbdde63a"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/moogs_structures/lang/fr_fr.json"
+hash = "387d8e59fc2c2ccc74cf831eca744d2f219150506dd0c0529469aeef54a4a6db"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/moonlight/lang/fr_fr.json"
+hash = "0990c9630f8936c5c1d2524192a55bc08ebde0645a3540bbaee2415c311de0a2"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/mowzies_cataclysm/lang/fr_fr.json"
+hash = "6d59316067979582e40cd4eaff02c0ce2c3741fcd4481e61fa8a55e8648b0ea5"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/mowziesmobs/lang/fr_fr.json"
+hash = "e932de19d483325434e78d23fd5526201d3d28923a0f6e9ce1e5ec9863ca6938"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/mvs/lang/fr_fr.json"
+hash = "a6ea26f49e180bffc52275e6a662a5e0a25a62d2f682b66497f20512ec39752a"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/mynethersdelight/lang/fr_fr.json"
+hash = "1f4cd942dd055ec1d37d6df9945d49ea2cd18d4ed249de8bdd100b58b057f8a9"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/naturescompass/lang/fr_fr.json"
+hash = "beb5d4b1d1c5ee5038e937081519cd06cc3c3de0e98897ce4c44abb86138219d"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/nbtac/lang/fr_fr.json"
+hash = "73bcfdc9140b7f15f983cba79d5da252f8a016043230addc058d2c85f7b32ee2"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/neruina/lang/fr_fr.json"
+hash = "543f27a398a13353e9381a0e9b5c55215bb215a6d74f9fce78778689803b810a"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/netherchested/lang/fr_fr.json"
+hash = "365022971b31ead203daf595e8f954a2deeaed5d6bc538a60864e9705fe9220b"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/netherexp/lang/fr_fr.json"
+hash = "9f121778329a9d7bb2e6e1a4ce517a0200974303f0328a4c668105735d2fc6a3"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/nitrogen_internals/lang/fr_fr.json"
+hash = "aacad14fd427ade59ab048fa8de21cf30eb14030e4e2c4e698dacbb8bad939d8"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/nochatreports/lang/fr_fr.json"
+hash = "3e2f8e749c34faefeffe6e872831dca326d2db8e4c877d868a710e9d6529fb34"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/notenoughanimations/lang/fr_fr.json"
+hash = "2122bf25244a5f8e998e740b88db775b141d5356aceb57c07f9c22fd39a9b93b"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/oceansdelight/lang/fr_fr.json"
+hash = "45a06cbacc271f2a737965caa71e29d9deb7c8cba17cd3224dc948b15180f08c"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/oldcannons/lang/fr_fr.json"
+hash = "dde85d194a22ebe9dbcfeab45605173599746513eeb1b34d10ee26f897eaed23"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/openpartiesandclaims/lang/fr_fr.json"
+hash = "e9ed0548af54b721fdd0908ba9c71ff240fc767b8704a16b9a17612bd6431940"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/particle_core/lang/fr_fr.json"
+hash = "d2297d939bfff536587f7183e2549ef5f58b669c18523934b06b502bb38b8792"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/particle_effects/lang/fr_fr.json"
+hash = "77a3f4b3f239e9908d56554c6b175b36a0ee3555914edf02b3a03295d18eb50e"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/patchouli/lang/fr_fr.json"
+hash = "041271f1584d61c52741714571720a67aec4c78a2882b3c031edd367d981438e"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/pet_cemetery/lang/fr_fr.json"
+hash = "d76686adfc8ad7ba82f16209bd0782c85c45c4cb9927ad3b846eb191a9c0a551"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/philipsruins/lang/fr_fr.json"
+hash = "0d4cb51839ac4bff4c573c10f3a885d9815428cbb9b62f6c64ddb06364b5c3cd"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/pingwheel/lang/fr_fr.json"
+hash = "7cb37308898c31427e86b00d1284378eedad51d5a093cd2cb318f0c0466a1cea"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/puzzlesapi/lang/fr_fr.json"
+hash = "a806df9ed3db23ab2e456983be6c971d5c59ccfaca630f80a0b218eea65b07bf"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/quark/lang/fr_fr.json"
+hash = "971162a72c41d0a628e304d19abb3954e7ce9299d161526ac811d74581db7510"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/raided/lang/fr_fr.json"
+hash = "d311c97a6eae800e0bede03e2b9858008bf1150feeb54a8905e5eea86895a326"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/reach-entity-attributes/lang/fr_fr.json"
+hash = "ca4a200a09a951306faa43f0b4dfe53b3c3e9cc9cb496e6accdc52dcc9b4e4dc"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/repurposed_structures/lang/fr_fr.json"
+hash = "7782c2a490877843d7faa946f8ef7c1a81283248be74fb634a00d2bf67504be8"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/resetcontrolsconfirmation/lang/fr_fr.json"
+hash = "ad8be6ceea229a4b867c0f9036f60b1b0a5c665a5731f014f06f7da1c6562a6f"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/resourcepackoverrides/lang/fr_fr.json"
+hash = "38a6f9bdabdd29d75cf7358829cda51f6a1bf6771e91421388cbfeffeb750591"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/revampedwolf/lang/fr_fr.json"
+hash = "199d29cc1d244f29f55f3b5a6940776d3d59b5d7cf663da88484ce4bd4ae838f"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/sawmill/lang/fr_fr.json"
+hash = "9f2c5532f3203c5e85897db77a2b9f3ad93867281bcaba7d652581cde7260454"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/sdrp/lang/fr_fr.json"
+hash = "44b37fe357c031c0c96ebcebb8ca649c6cf15be5141cd02bf8b7ba6baac65169"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/sereneseasons/lang/fr_fr.json"
+hash = "78b8042b65c29b6dbf56d8d8e673d7b93e6d1ebc90ee1bd628bdc328f8046d8f"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/serverbrowser/lang/fr_fr.json"
+hash = "f47d8fdeb11e2b72fe1c13bbf1d15ffebe29d8c3d5e5a1e1cf72a6495d3f58f4"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/shieldexp/lang/fr_fr.json"
+hash = "c8d03ab6ef6f05bae276bfd00a24107d06cae35f097bd3869bb1ef96b8fa13e3"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/shippy_ships/lang/fr_fr.json"
+hash = "5d05eb9d3341147b373b9f97e8737c3c88510b187884e19f4150f3632a0ce149"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/simplyswords/lang/fr_fr.json"
+hash = "d9135fd10f8a42a522982fc73e48d102bd271688d2ecea5002233fa7088f9e59"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/simplytooltips/lang/fr_fr.json"
+hash = "4a96826129ef06ad3bc2490b2b5c3416345b7c9586302b106aa19e88dda489a6"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/skinlayers3d/lang/fr_fr.json"
+hash = "b0a0e81c1f01a95f8276ace6481efb3a475992a602ddd445fa54e11f1c5f647e"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/snowrealmagic/lang/fr_fr.json"
+hash = "998963b0bb9bea080907d46d1c5877def149d0162b83ed2dde30dd2bd966d07a"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/sodium/lang/fr_fr.json"
+hash = "da672f7c02d098fc206667835e93c20d48755fc2d68501fb66e2b83485415270"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/sodiumdynamiclights/lang/fr_fr.json"
+hash = "e4789c0933262f69d3f4ea338967d003ca2836d7a6337b6b524021f5fc468612"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/soulfulnether/lang/fr_fr.json"
+hash = "a3c88cdfdda52c62cb1f88812f581fc33d3b957e52341ea60ab144b72e127d60"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/sound_physics_remastered/lang/fr_fr.json"
+hash = "2c7eeb95fc45d676cf59c8cddea8dcc9f4bba8c4fbe6af2ba83062e8edab8fa0"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/spawnersplus/lang/fr_fr.json"
+hash = "9bf89b2f1d23bbc307ef09116e0b508edf60854ec75b2f39601c9df193d35298"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/stalwart_dungeons/lang/fr_fr.json"
+hash = "efa6c910c0fc53425651f64aae6e6f511dc904ee67ce23db5b51b5049bef8dd9"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/stoneworks/lang/fr_fr.json"
+hash = "272acfc2d6846611737b5e84905be5fac732386f09807ee78fe3f9ca2a2305ed"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/storagenetwork/lang/fr_fr.json"
+hash = "3c6598f42ed9947a64f5978b427f7d9b3d024891615e85899e6c5af42268d65f"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/structure_gel/lang/fr_fr.json"
+hash = "8e8c82ed2c53e2cb2569a89337a2fcd6bdae7c52304069fe77ff5c6eb82be924"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/structure_layout_optimizer/lang/fr_fr.json"
+hash = "7d884780a112e39a3d1ca1cb6acd992ba6b0bd5ce165dee32a19cf3e9e91c0a4"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/stylisheffects/lang/fr_fr.json"
+hash = "a197f7938fa36ec75bb21f754b58f29323182afaaea12f161c3a2d16572d0b14"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/subtle_effects/lang/fr_fr.json"
+hash = "61c732206e458ebf9458f39c18569fcf9dabf3691d1d748dff05d34fc91a4c6d"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/supplementaries/lang/fr_fr.json"
+hash = "f171c1bde3bc6122b8f33bc962319d86eaf0a1aa96de521704143ffd9f61566e"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/suppsquared/lang/fr_fr.json"
+hash = "f9eee848caed34caae0d66df1a0fc463966225585e73dc33976ba6171e6aeaa5"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/takesapillage/lang/fr_fr.json"
+hash = "562fa73aae47a72f08263a7ed56db393c8a15610202fc5f2fdc84fae084168e1"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/terrablender/lang/fr_fr.json"
+hash = "995beac70d72d94db63237ac285efa91e4aca56b6e1dade092c8e68ad3045222"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/tipsmod/lang/fr_fr.json"
+hash = "148b19eb424f73ffd4d9a9c9345a8136e69812c53a5da0684c90a738996fdf8e"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/tradingpost/lang/fr_fr.json"
+hash = "1a5965d26a0d5eeb0dacf776e719d5f454123fdc15337f67cc868e2383767232"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twigs/lang/fr_fr.json"
+hash = "0b0dbbf1b1c05a117506658194ee3ceca29ffa6349629325017bbf70a55b9870"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightdelight/lang/fr_fr.json"
+hash = "9f5f18f512a3f78618ff1ffd770b927a17d6baef0a7542065a51bcf463e74d4c"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightdelight/patchouli_books/twilight_guide/fr_fr/categories/effects.json"
+hash = "ea66727d1681e5c3596a9aef5f7949c6f9c69ce11225241b384a71db9da96437"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightdelight/patchouli_books/twilight_guide/fr_fr/categories/tricks.json"
+hash = "ad036146be9e8eb5f8335afaa509182074e369181a2a967861b2330674f5a128"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightdelight/patchouli_books/twilight_guide/fr_fr/entries/effects/aurora_glowing.json"
+hash = "7da39ed5da41c2503ce9a8977d1e244a507410057e0aacdda7b94e227359b2c8"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightdelight/patchouli_books/twilight_guide/fr_fr/entries/effects/fire_range.json"
+hash = "267feecf760eb931a2a8fd97500eb03b4b0bd03eb567cbd6114cf47e68f180f2"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightdelight/patchouli_books/twilight_guide/fr_fr/entries/effects/frozen_range.json"
+hash = "25e0a529e0eda56ee602455b3123468924f739ef9dc5ff129cb2c4351ac316a6"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightdelight/patchouli_books/twilight_guide/fr_fr/entries/effects/lich_charge.json"
+hash = "b443dda175f186861915eef2e5c859d6319c7b7a219e3595ae804fd59366e756"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightdelight/patchouli_books/twilight_guide/fr_fr/entries/effects/poison_range.json"
+hash = "785e40d8b75da6f504f6e21fa9b80047f8e387f2f9fbaf70371cc4fd4ea119d8"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightdelight/patchouli_books/twilight_guide/fr_fr/entries/effects/temporal_sadness.json"
+hash = "3eaafae92ab324a82bcce3e3930623342a656c2a226744f7686c7b125ff1e438"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightdelight/patchouli_books/twilight_guide/fr_fr/entries/effects/twilight_aura.json"
+hash = "1e703a79ad41c6f7950d6c039da0ea4bc2f50e936427986e075027cdaba9d02e"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightdelight/patchouli_books/twilight_guide/fr_fr/entries/tricks/fiddlehead_farming.json"
+hash = "83fdbafbb55cae6c4a9b58b6338c64af1cc2a39c7f519d848959721cf215ecb8"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightdelight/patchouli_books/twilight_guide/fr_fr/entries/tricks/fiery_cooking_pot.json"
+hash = "473d579a9ead29a43bd46730f441f97b6376b298aab73bbf8cc7b069f0cbd6be"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightdelight/patchouli_books/twilight_guide/fr_fr/entries/tricks/ironwood_farming.json"
+hash = "451d36a2b4dde99fe4ea67f98958c76ea6c214d1078e4beb7cb26db0cbcc6142"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightdelight/patchouli_books/twilight_guide/fr_fr/entries/tricks/lily_farming.json"
+hash = "5c62400dc81dee85e5e887550cae7ecbdf068e858a7904d055d9d453f59dece5"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightdelight/patchouli_books/twilight_guide/fr_fr/entries/tricks/maze_stove.json"
+hash = "0800d1fc19aab48bc5cd05c20b63014dfa2dffbd7c976dfd6c54bc7673e696fb"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightdelight/patchouli_books/twilight_guide/fr_fr/entries/tricks/redcap_crab_drops.json"
+hash = "1e23fe25e34a8ada0dc1e765ffd7755534683aa7019bd6e38207f3ef10352e12"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightdelight/patchouli_books/twilight_guide/fr_fr/entries/tricks/renewable_115.json"
+hash = "ccdd7522576ee549bfe7fc98e2a9bd6adbf679ed1b6ee2801b359952932e676f"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightdelight/patchouli_books/twilight_guide/fr_fr/entries/tricks/renewable_liveroot.json"
+hash = "573b4a997015b3e937779f13ef664dac0b0c71b42dac0b1f6238d79bb10e09c6"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightdelight/patchouli_books/twilight_guide/fr_fr/entries/tricks/tomahawk_smeak.json"
+hash = "f999a8d9b4d5d3cacc89c6f0970d4794b8f96b979ddd50c16b4141ac84b0e08c"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightdelight/patchouli_books/twilight_guide/fr_fr/entries/tricks/twilight_rich_soil.json"
+hash = "a55f408ed7be7ba393dd8cfa1a219afc53bf5652bd300089d3f63bb29332c7a2"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/twilightforest/lang/fr_fr.json"
+hash = "61e69f1f487c752a5ec7c6d72e01d9124c004b460716be8d814acb28a5f82c63"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/umbral_skies/lang/fr_fr.json"
+hash = "b867e8c8af7b1af428c44a3d3af9d3ccaa8ad7a9ed04f72a9748b58e1763162f"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/underlay/lang/fr_fr.json"
+hash = "2bb4ddbdf28687cf0a24a5272e16eec8c07a2771a71922d8f497809d29bbe51b"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/v_slab_compat/lang/fr_fr.json"
+hash = "48f0fee20355d7c0ccda103ba794903e2d8c37eee72f8c8122853066efb37166"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/vanillabackport/lang/fr_fr.json"
+hash = "8c09c86bd5352bc694ec4645b89490946395a96bcfd61579d2b6c37a5632ae18"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/veinmining/lang/fr_fr.json"
+hash = "c88e11983d666151f4d28742f22c8c72954ff4c252ef20e73d1b4f08895af674"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/voidtotem/lang/fr_fr.json"
+hash = "a6ccaabe7d8420169b26376a2c995bb9135a4a342ee6bc8e7700ba261c9be617"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/wakes/lang/fr_fr.json"
+hash = "1059b22082e9737770a697a5003c557fb97b735931d71fe74805efaf9121fc94"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/waystones/lang/fr_fr.json"
+hash = "b91a2ee47d48e4bba794b6d664a4911327b0d7d3457f643eb000c82d7de1754a"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/whatareyouvotingfor/lang/fr_fr.json"
+hash = "41216b273dbee2058d73a26d8edc4769e8e2ab33b58859a5853f1ec1d20593a4"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/worldplaytime/lang/fr_fr.json"
+hash = "99609cf5591a381c7c0562192b3ba01bfe10dc746da47869ad8910e83ce7eb66"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/xaerobetterpvp/lang/fr_fr.json"
+hash = "f237243505f986ba3bd7b598c9587cbef9ba29190b26835b2c07b3fcb5875b3b"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/xaerolib/lang/fr_fr.json"
+hash = "605a6806177c0f7cc53725d5618f9694cb0549c8d86c6e8728b8c67b952ce5e5"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/xaerominimap/lang/fr_fr.json"
+hash = "5dd5cb1906944095b38448f68c83c57ad35066f1d0ac3e98da37d91b9b0fa58d"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/xaeroplus/lang/fr_fr.json"
+hash = "3a93cbe539c862b2121636497edc2203d8d7c2acb6a12f22e128441697cc8927"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/xaeroworldmap/lang/fr_fr.json"
+hash = "3ccff67b5aea3b772bd833cdbf38d2acd4feac214558acd56e9add67bcefa08d"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/xpbook/lang/fr_fr.json"
+hash = "ee54df57787101bbdc345d4b46d09afc50ff361fec6076933837de4e0f34c939"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/yet_another_config_lib_v3/lang/fr_fr.json"
+hash = "cba6aebf3037fc90681ef5a0c3e34b9b4825029eedee8bdc8bd7cccf750df218"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/yigd/lang/fr_fr.json"
+hash = "c36c7a3814b44223ecd4f748d86d7fa913c32c592f28b3a378e0eb453bf0a008"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/yungscavebiomes/lang/fr_fr.json"
+hash = "194f456d168059141c95faa61a43d9dedf43b2c8b81125bf9f6895a7efadd7e4"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/assets/zeta/lang/fr_fr.json"
+hash = "622958246b53d3cc9a063b630a10c0987512ac6af3e1d5aa6386adfeed21a33a"
+
+[[files]]
+file = "resourcepacks/BMC4 Traduction FR/pack.mcmeta"
+hash = "2814d1f8a9ad76db5fc2c7639396d0e24956eef5dca88e70c68843ed19f1a460"
+
+[[files]]
+file = "resourcepacks/BMC4-recettes.zip"
+hash = "c9d9d8c3b312306493e7552d8ccedc82dc8004c37c36f65dc1bfa22a7736fa60"

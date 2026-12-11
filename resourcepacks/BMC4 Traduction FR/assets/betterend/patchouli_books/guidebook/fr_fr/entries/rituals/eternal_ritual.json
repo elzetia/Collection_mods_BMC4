@@ -1,0 +1,44 @@
+{
+  "name": "Rituel éternel",
+  "icon": "betterend:eternal_pedestal",
+  "read_by_default": true,
+  "category": "betterend:rituals",
+  "pages": [
+    {
+      "type": "text",
+      "text": "« Une façon pas si simple de retourner dans l'Overworld. »$(br2)En voyageant dans le monde de l'End, vous pouvez tomber sur d'anciennes ruines."
+    },
+    {
+      "type": "image",
+      "text": "Il y a un cadre détruit (ou non) en $(bold)flavolite runique$() et six piédestaux autour.",
+      "border": false,
+      "images": [
+        "betterend:textures/images/eternal_ritual/portal_structure.png"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Ce sont les vestiges des majestueux portails qui reliaient autrefois les mondes de l'End et de l'Overworld.$(br2)Pour activer le portail, vous devez réparer le cadre (s'il est brisé)."
+    },
+    {
+      "type": "image",
+      "text": "Et placer 6 $(bold)cristaux éternels$() sur les piédestaux.",
+      "border": false,
+      "images": [
+        "betterend:textures/images/eternal_ritual/portal_frame_full.png"
+      ]
+    },
+    {
+      "type": "image",
+      "text": "Une fois le dernier cristal placé, le portail sera activé.",
+      "border": false,
+      "images": [
+        "betterend:textures/images/eternal_ritual/ritual_finished.png"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "La $(bold)flavolite runique$() (pour réparer le cadre) et les $(bold)cristaux éternels$() s'obtiennent grâce au $(l:rituals/infusion_ritual)rituel d'infusion$(/l)."
+    }
+  ]
+}

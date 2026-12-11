@@ -1,0 +1,6 @@
+{
+ "config.aether_emissivity.client.emissives.emissive_phoenix_armor": "Active l'émissivité de l'armure du Phénix",
+ "config.aether_emissivity.client.emissives.emissive_sentry_boots": "Active l'émissivité des bottes de sentinelle",
+ "config.aether_emissivity.client.emissives.emissive_shield_of_repulsion": "Active l'émissivité du bouclier de répulsion",
+ "pack.aether_emissivity.mod.description": "Ressources de The Aether: Emissivity"
+}

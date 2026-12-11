@@ -1,0 +1,20 @@
+{
+  "name": "Butin des redcaps et des crabes casques",
+  "icon": "twilightdelight:redcanp",
+  "category": "twilightdelight:tricks",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": [
+        "twilightdelight:redcanp",
+        "twilightdelight:omazeo"
+      ],
+      "text": "Les redcaps et leur variante sapeur ont une chance de lâcher du Redcanp et de l'Omazeo, le sapeur en lâchant plus souvent."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightdelight:helmet_crab_claw",
+      "text": "Tuez un crabe casque avec un couteau pour obtenir à coup sûr une pince de crabe casque, qui coupe comme un couteau et tond comme des cisailles."
+    }
+  ]
+}

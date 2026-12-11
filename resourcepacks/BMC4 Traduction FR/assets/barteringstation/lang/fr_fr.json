@@ -1,0 +1,5 @@
+{
+ "block.barteringstation.bartering_station": "Poste de troc",
+ "container.barteringstation.bartering_station": "Poste de troc",
+ "gui.barteringstation.bartering_station.piglins": "%s piglin(s) trouvé(s) à proximité pour le troc"
+}

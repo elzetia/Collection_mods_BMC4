@@ -1,0 +1,12 @@
+{
+ "modmenu.descriptionTranslation.particle_effects": "Mod Fabric visuel qui ajoute des particules texturées uniques pour chaque effet du Minecraft vanilla !",
+ "particle_effects.modmenu.category.general.name": "§lGénéral",
+ "particle_effects.modmenu.formatter.enabled_or_disabled.false": "Désactivés",
+ "particle_effects.modmenu.formatter.enabled_or_disabled.true": "Activé",
+ "particle_effects.modmenu.no_config_library_screen.message": "Vous devez installer §6§lYet Another Config Lib [YACL]§f pour ouvrir l'écran de configuration de Particle Effects.\n\n§a§lOuvrir la page Modrinth de §6§lYACL §a§l?",
+ "particle_effects.modmenu.option.debug_log_enabled.description": "Si activé, des informations supplémentaires sont consignées dans la console pour le débogage ; sinon, non.",
+ "particle_effects.modmenu.option.debug_log_enabled.name": "§6Journal de débogage activé",
+ "particle_effects.modmenu.option.mod_enabled.description": "Si activé, chaque particule de chaque effet est remplacée par une texture unique ; sinon, non.",
+ "particle_effects.modmenu.option.mod_enabled.name": "Mod activé",
+ "particle_effects.modmenu.title": "§lConfiguration de Particle Effects"
+}

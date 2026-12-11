@@ -1,0 +1,18 @@
+{
+ "argument.entity.options.curios.description": "Inventaire de curios de l'entité",
+ "commands.curios.drop.success": "Objets lâchés dans l'emplacement %s de %s",
+ "commands.curios.dropAll.success": "Objets lâchés dans tous les emplacements de %s",
+ "commands.curios.replace.success": "Emplacement %s de %s remplacé par %s",
+ "curios.identifier.bracelet": "Bracelet",
+ "curios.identifier.curio": "Curio",
+ "curios.modifiers.slots.plus.0": "+%s emplacements %s",
+ "curios.modifiers.slots.plus.1": "+%s%% emplacements %s",
+ "curios.modifiers.slots.plus.2": "+%s%% emplacements %s",
+ "curios.modifiers.slots.take.0": "-%s emplacements %s",
+ "curios.modifiers.slots.take.1": "-%s%% emplacements %s",
+ "curios.modifiers.slots.take.2": "-%s%% emplacements %s",
+ "curios.name": "Curios",
+ "gui.curios.page": "Page %d / %d",
+ "gui.curios.toggle.cosmetics": "Basculer les cosmétiques",
+ "key.curios.category": "Curios"
+}

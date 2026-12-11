@@ -1,0 +1,10 @@
+{
+ "key.category.xaeroplus.keybindings": "XaeroPlus",
+ "xaeroplus.gui.off": "Désactivé",
+ "xaeroplus.gui.orange": "Orange",
+ "xaeroplus.gui.world_map.draw_ellipse": "Ellipse",
+ "xaeroplus.gui.world_map.locked_map_help": "Ou activez « Ignorer les verrous de fichiers de carte » dans les paramètres de WorldMap",
+ "xaeroplus.setting.null_overworld_dimension_folder": "Dossier de dim. OW nul",
+ "xaeroplus.setting.palette_new_chunks_highlighting": "Nouveaux chunks palette",
+ "xaeroplus.setting.portal_skip_old_chunks_inverse": "PortalSkip anciens chunks inversé"
+}

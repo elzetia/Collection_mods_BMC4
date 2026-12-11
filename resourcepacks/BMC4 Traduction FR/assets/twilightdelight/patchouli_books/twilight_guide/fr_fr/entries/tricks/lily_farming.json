@@ -1,0 +1,16 @@
+{
+  "name": "Culture du nénuphar",
+  "icon": "twilightforest:huge_lily_pad",
+  "category": "twilightdelight:tricks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Placez de la terre riche un bloc sous l'eau, et un nénuphar au-dessus de l'eau. Le nénuphar peut devenir un énorme nénuphar si l'espace le permet.$(br2)Un nénuphar à côté d'un énorme nénuphar peut aussi devenir un énorme nénuphar d'eau."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:huge_water_lily",
+      "text": "Une fois le nénuphar devenu un énorme nénuphar d'eau, il continuera de répandre d'autres nénuphars autour de lui."
+    }
+  ]
+}

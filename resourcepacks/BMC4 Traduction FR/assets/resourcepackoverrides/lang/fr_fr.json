@@ -1,0 +1,11 @@
+{
+ "packAction.copyId.description": "Maintenez %s pour copier",
+ "packAction.copyId.success": "Copié !",
+ "packAction.copyId.title": "Copier l'identifiant du pack",
+ "packAction.reloadSettings.description": "Maintenez %s pour recharger",
+ "packAction.reloadSettings.success": "Rechargé !",
+ "packAction.reloadSettings.title": "Recharger les réglages",
+ "packAction.toggleDebug.description": "Maintenez %s pour basculer",
+ "packAction.toggleDebug.success": "Basculé !",
+ "packAction.toggleDebug.title": "Afficher/masquer les identifiants de pack"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Culture de crosse de fougère",
+  "icon": "twilightdelight:fiddlehead_clump",
+  "category": "twilightdelight:tricks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Plantez une crosse de fougère sur de la terre riche ou de la terre riche du crépuscule et elle se transformera en touffe de crosses de fougère.$(br2)La touffe passe par 4 stades de croissance sur une terre qui permet les colonies. Gardez l'espace au-dessus vide pour que de hautes frondes puissent pousser, et utilisez de la poudre d'os pour accélérer la croissance."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightdelight:fiddlehead_clump",
+      "text": "Casser une touffe mature donne de 2 à 5 crosses de fougère selon son stade.$(br2)À maturité complète, récoltez-la avec des cisailles pour obtenir la touffe elle-même, ou coupez-la sur une planche à découper avec un couteau pour obtenir 5 crosses de fougère."
+    }
+  ]
+}

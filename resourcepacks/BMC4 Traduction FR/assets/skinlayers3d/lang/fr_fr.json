@@ -1,0 +1,12 @@
+{
+ "modmenu.descriptionTranslation.skinlayers3d": "Affiche la couche de skin du joueur en 3D",
+ "text.skinlayers.applySodiumWorkaround.enable": "Contournement pour Sodium",
+ "text.skinlayers.applySodiumWorkaround.enable.tooltip": "Contournement du problème des faces de cube inversées de Sodium dans certaines versions(?). À n'activer que si vous utilisez Sodium et que les côtés des couches de skin sont manquants.",
+ "text.skinlayers.compatibilityMode.enable": "Mode de compatibilité",
+ "text.skinlayers.compatibilityMode.enable.tooltip": "Autre méthode de rendu des couches, pouvant corriger certains problèmes de compatibilité avec d'autres mods",
+ "text.skinlayers.irisCompatibilityMode.enable": "Mode de compatibilité Iris",
+ "text.skinlayers.irisCompatibilityMode.enable.tooltip": "Autre méthode de rendu des couches, qui corrige les ombres et couleurs étranges avec les shaders Iris. À n'activer qu'en cas de besoin. Les connexions des coins seront rompues.",
+ "text.skinlayers.tab.heads": "Têtes de joueur",
+ "text.skinlayers.tab.other": "Autres réglages",
+ "text.skinlayers.tab.player": "Joueurs"
+}

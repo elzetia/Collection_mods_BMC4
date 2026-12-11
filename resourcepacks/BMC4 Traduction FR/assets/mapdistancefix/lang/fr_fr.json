@@ -1,0 +1,19 @@
+{
+ "config.mapdistancefix.category.formatting": "Mise en forme",
+ "config.mapdistancefix.category.general": "Général",
+ "config.mapdistancefix.option.distanceFormat": "Format de distance",
+ "config.mapdistancefix.option.distanceFormat.tooltip": "Chaîne de format de l'affichage de la distance. Utilisez ％d pour la valeur de la distance.\nExemple : « ％dm » s'affiche « 100m »",
+ "config.mapdistancefix.option.shortUnitThreshold": "Seuil des unités courtes",
+ "config.mapdistancefix.option.shortUnitThreshold.tooltip": "Distance en blocs à partir de laquelle les unités courtes sont utilisées",
+ "config.mapdistancefix.option.showDistance": "Afficher la distance",
+ "config.mapdistancefix.option.showDistance.tooltip": "Affiche la distance jusqu'au centre de la carte sur les icônes des joueurs",
+ "config.mapdistancefix.option.showDistanceInsideBoundaries": "Afficher la distance à l'intérieur des limites",
+ "config.mapdistancefix.option.showDistanceInsideBoundaries.tooltip": "Affiche aussi la distance lorsque le joueur se trouve dans les limites de la carte",
+ "config.mapdistancefix.option.showDistanceWhenOffMap": "Afficher la distance hors de la carte",
+ "config.mapdistancefix.option.showDistanceWhenOffMap.tooltip": "Affiche la distance lorsque le joueur se trouve en dehors des limites de la carte",
+ "config.mapdistancefix.option.showStructureDistances": "Afficher la distance jusqu'à la structure la plus proche",
+ "config.mapdistancefix.option.showStructureDistances.tooltip": "Affiche la distance jusqu'à la structure la plus proche (manoir, monument, village, etc.) sous la flèche du joueur, au lieu de la distance jusqu'au centre de la carte",
+ "config.mapdistancefix.option.useShortUnits": "Utiliser les unités courtes",
+ "config.mapdistancefix.option.useShortUnits.tooltip": "Utilise des unités abrégées (par ex. « 1.5k » au lieu de « 1500m ») pour les grandes distances",
+ "config.mapdistancefix.title": "Paramètres de Map Distance Fix"
+}

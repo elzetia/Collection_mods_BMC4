@@ -1,0 +1,12 @@
+{
+ "text.autoconfig.voidtotem.option.ADD_END_CITY_TREASURE": "Ajouter un trésor de cité de l'End",
+ "text.autoconfig.voidtotem.option.BLACKLISTED_DIMENSIONS": "Dimensions sur liste noire",
+ "text.autoconfig.voidtotem.option.DISPLAY_TOTEM_ON_CHEST": "Afficher le totem sur le coffre",
+ "text.autoconfig.voidtotem.option.GIVE_TOTEM_EFFECTS": "Donner les effets du totem",
+ "text.autoconfig.voidtotem.option.IS_INVERTED_BLACKLIST": "Liste noire inversée",
+ "text.autoconfig.voidtotem.option.NEEDS_TOTEM": "Nécessite un totem",
+ "text.autoconfig.voidtotem.option.SHOW_TOTEM_TOOLTIP": "Afficher l'infobulle du totem",
+ "text.autoconfig.voidtotem.option.TELEPORT_HEIGHT_OFFSET": "Décalage de la hauteur de téléportation",
+ "text.autoconfig.voidtotem.option.USE_TOTEM_FROM_INVENTORY": "Utiliser le totem depuis l'inventaire",
+ "trinkets.slot.charm.charm": "Bibelot"
+}

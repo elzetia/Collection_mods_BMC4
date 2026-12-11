@@ -1,0 +1,12 @@
+{
+  "name": "Obtenir de la racine vive",
+  "icon": "twilightforest:liveroot",
+  "category": "twilightdelight:tricks",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:liveroot_block",
+      "text": "Les blocs de racines adjacents à de la terre riche et à un bloc de racine vive se transformeront lentement en bloc de racine vive, ce qui rend la racine vive cultivable."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "block.incubation.chicken_egg_crate": "Caisse d'œufs de poule",
+ "block.incubation.hay_chicken_nest": "Nid de poule en foin",
+ "block.incubation.hay_duck_nest": "Nid de canard en foin",
+ "block.incubation.hay_nest": "Nid en foin",
+ "block.incubation.hay_turkey_nest": "Nid de dinde en foin",
+ "block.incubation.turtle_egg_crate": "Caisse d'œufs de tortue",
+ "block.incubation.twig_chicken_nest": "Nid de poule en brindilles",
+ "block.incubation.twig_duck_nest": "Nid de canard en brindilles",
+ "block.incubation.twig_nest": "Nid en brindilles",
+ "block.incubation.twig_turkey_nest": "Nid de dinde en brindilles",
+ "item.incubation.chicken_egg": "Œuf de poule",
+ "item.incubation.fried_egg": "Œuf au plat",
+ "item.incubation.scrambled_eggs": "Œufs brouillés",
+ "painting.incubation.culprit.author": "five",
+ "painting.incubation.culprit.title": "Coupable",
+ "painting.incubation.egg.author": "five",
+ "painting.incubation.egg.title": "Oeuf"
+}

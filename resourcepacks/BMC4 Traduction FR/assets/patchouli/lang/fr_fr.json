@@ -1,0 +1,7 @@
+{
+ "item.patchouli:intro_book.name": "Patchouli",
+ "item.patchouli:pamphlet.landing": "Un livret de test, c'est-à-dire un livre avec une seule catégorie.",
+ "item.patchouli:pamphlet.name": "Livret de test",
+ "patchouli.gui.lexicon.button.config": "Configuration",
+ "patchouli.gui.lexicon.button.toggle_mock_header": "Afficher/masquer l'en-tête factice"
+}

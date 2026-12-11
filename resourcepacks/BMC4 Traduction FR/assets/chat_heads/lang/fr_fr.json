@@ -1,0 +1,15 @@
+{
+ "modmenu.descriptionTranslation.chat_heads": "Voyez avec qui vous discutez !\nCe mod ajoute les têtes des joueurs à côté de leurs messages dans le chat.",
+ "text.autoconfig.chat_heads.option.detectNameAliases": "Détecter automatiquement les alias de noms",
+ "text.autoconfig.chat_heads.option.detectNameAliases.@Tooltip": "Recherche les réponses aux commandes /realname sur les\nserveurs EssentialsX et ajoute automatiquement un alias.",
+ "text.autoconfig.chat_heads.option.drawShadow": "Afficher l'ombre",
+ "text.autoconfig.chat_heads.option.handleSystemMessages": "Gérer les messages système",
+ "text.autoconfig.chat_heads.option.handleSystemMessages.@Tooltip": "Détermine si des têtes peuvent être ajoutées aux messages « purs » du serveur.\nNotez que de nombreux serveurs (par ex. avec le plugin FreedomChat)\ntransforment les messages des joueurs en messages du serveur !\nNe désactivez cette option que si vous savez ce que vous faites !",
+ "text.autoconfig.chat_heads.option.renderPosition": "Position d'affichage",
+ "text.autoconfig.chat_heads.option.renderPosition.@Tooltip": "Où afficher les têtes dans le chat\n\nRemarque : « Avant le nom » peut être incompatible avec certains mods.\nAvec Caxton et Modern UI, « Avant la ligne » sera utilisé automatiquement.",
+ "text.autoconfig.chat_heads.option.renderPosition.BEFORE_LINE": "Avant la ligne",
+ "text.autoconfig.chat_heads.option.renderPosition.BEFORE_NAME": "Avant le nom",
+ "text.autoconfig.chat_heads.option.threeDeeNess": "Effet 3D",
+ "text.autoconfig.chat_heads.option.threeDeeNess.@Tooltip": "Affiche la couche du chapeau légèrement plus grande\npour que les têtes du chat paraissent moins plates.\nCela peut causer des problèmes d'affichage.\nRejoignez un monde pour voir un aperçu !",
+ "text.autoconfig.chat_heads.title": "Têtes dans le chat"
+}

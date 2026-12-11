@@ -1,0 +1,15 @@
+{
+ "screen.daytime_switcher.algorithm": "Algorithme",
+ "screen.daytime_switcher.algorithm.grayscale_and_hsl": "Niveaux de gris et TSL",
+ "screen.daytime_switcher.algorithm.grayscale_and_hsp": "Niveaux de gris et HSP",
+ "screen.daytime_switcher.algorithm.grayscale_and_hsv": "Niveaux de gris et TSV",
+ "screen.daytime_switcher.algorithm.grayscale_and_linear": "Niveaux de gris et linéaire",
+ "screen.daytime_switcher.algorithm.hsl": "TSL",
+ "screen.daytime_switcher.algorithm.hsp": "HSP",
+ "screen.daytime_switcher.algorithm.hsv": "HSV",
+ "screen.daytime_switcher.algorithm.linear": "Linéaire",
+ "screen.daytime_switcher.front_brightness": "Luminosité de la police",
+ "screen.daytime_switcher.interface_darkness": "Obscurité de l'interface",
+ "screen.debug.identifier": "Identifiant de l'écran : %s",
+ "screen.debug.menuType": "Type de menu : %s"
+}

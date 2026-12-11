@@ -1,0 +1,6 @@
+{
+ "block.underlay.overlay": " (Superposition)",
+ "commands.underlay.config.edit.success": "%s défini sur %s",
+ "config.jade.plugin_underlay.overlay": "Superposition",
+ "config.jade.plugin_underlay.overlay.tooltip": "Affiche les infobulles de superposition d'Underlay"
+}

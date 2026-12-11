@@ -1,0 +1,7 @@
+{
+ "block.tradingpost.trading_post": "Comptoir commercial",
+ "container.trading_post": "Comptoir commercial",
+ "trading_post.no_trader_found": "Impossible de trouver un marchand disponible à proximité",
+ "trading_post.search": "Rechercher...",
+ "trading_post.trader_gone": "Le marchand n'est plus disponible."
+}

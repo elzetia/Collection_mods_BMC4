@@ -1,0 +1,15 @@
+{
+ "block.magnumtorch.amethyst_magnum_torch": "Torche Magnum en améthyste",
+ "block.magnumtorch.diamond_magnum_torch": "Torche Magnum en diamant",
+ "block.magnumtorch.emerald_magnum_torch": "Torche Magnum en émeraude",
+ "block.magnumtorch.magnum_torch.info": "Empêche l'apparition de créatures dans une zone immense.",
+ "block.magnumtorch.magnum_torch.info.blacklist": "Liste noire : %s",
+ "block.magnumtorch.magnum_torch.info.horizontal_range": "Portée horizontale : %s",
+ "block.magnumtorch.magnum_torch.info.mob_types": "Type(s) de créature : %s",
+ "block.magnumtorch.magnum_torch.info.more": "Maintenez %s pour plus d'informations",
+ "block.magnumtorch.magnum_torch.info.shape_type": "Type de forme : %s",
+ "block.magnumtorch.magnum_torch.info.shift": "Maj",
+ "block.magnumtorch.magnum_torch.info.vertical_range": "Portée verticale : %s",
+ "block.magnumtorch.magnum_torch.info.whitelist": "Liste blanche : %s",
+ "itemGroup.magnumtorch.main": "Torche Magnum"
+}

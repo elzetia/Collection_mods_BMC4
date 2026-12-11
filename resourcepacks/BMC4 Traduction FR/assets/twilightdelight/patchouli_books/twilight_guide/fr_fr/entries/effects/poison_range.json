@@ -1,0 +1,16 @@
+{
+  "name": "Zone de poison",
+  "icon": "twilightforest:steeleaf_ingot",
+  "category": "twilightdelight:effects",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cet effet protège le joueur de l'effet Poison et applique Poison à tous les ennemis autour de vous. Il inflige des dégâts bien plus vite que le poison normal.$(br2)La zone d'effet est signalée par des particules vertes."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:steeleaf_ingot",
+      "text": "S'obtient avec les boissons et les desserts préparés avec de la feuille d'acier."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+ "guardvillagers.advancements.adventure.recruit_guard.description": "Donnez une épée à un villageois sans emploi pour aider à défendre le village",
+ "guardvillagers.advancements.adventure.recruit_guard.title": "Nous avons besoin de vous, nouvelle recrue !",
+ "stat.guardvillagers.guards_made": "Gardes créés",
+ "subtitles.entity.guard.ambient": "Un garde marmonne",
+ "subtitles.entity.guard.death": "Un garde meurt",
+ "subtitles.entity.guard.hurt": "Un garde est blessé",
+ "subtitles.entity.guard.no": "Un garde n'est pas d'accord",
+ "subtitles.entity.guard.yes": "Un garde est d'accord"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Surbrillance d'aurore",
+  "icon": "twilightforest:aurora_block",
+  "category": "twilightdelight:effects",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cet effet donne à vous et à toutes les entités que vous voyez une aura lumineuse arc-en-ciel, objets compris.$(br2)Il est utile pour trouver des ennemis derrière les murs, des objets oubliés et des cavernes souterraines."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:aurora_block",
+      "text": "S'obtient avec les boissons et les desserts préparés avec du bloc d'aurore."
+    }
+  ]
+}

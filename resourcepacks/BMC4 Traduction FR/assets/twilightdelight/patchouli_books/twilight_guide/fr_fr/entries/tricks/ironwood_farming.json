@@ -1,0 +1,12 @@
+{
+  "name": "Culture du bois de fer",
+  "icon": "twilightdelight:ironwood_sapling",
+  "category": "twilightdelight:tricks",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightdelight:ironwood_sapling",
+      "text": "Plantez une pousse de bois sombre sur de la terre riche du crépuscule. Chaque fois que la terre la stimule, la pousse au-dessus peut se transformer en pousse de bois de fer. Laissez-la devenir un arbre pour obtenir du bois de fer."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Terre riche du crépuscule",
+  "icon": "twilightdelight:twilight_rich_soil",
+  "category": "twilightdelight:tricks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La terre riche du crépuscule stimule les plantes situées au-dessus et en dessous plusieurs fois par tick aléatoire. Le nombre d'essais peut être modifié dans la configuration.$(br2)Labourez-la avec une houe pour obtenir des terres agricoles en terre riche du crépuscule, qui stimulent les cultures lorsqu'elles sont complètement humides."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "twilightdelight:twilight_rich_soil"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightdelight:witchcraft_bone_meal",
+      "text": "Sinon, utilisez de la poudre d'os de sorcellerie sur de la terre uberous pour la convertir en terre riche du crépuscule.$(br2)Comme la terre riche, elle convertit aussi le Mushgloom et la crosse de fougère au-dessus en colonies."
+    }
+  ]
+}

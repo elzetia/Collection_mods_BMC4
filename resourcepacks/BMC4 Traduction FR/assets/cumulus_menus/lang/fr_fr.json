@@ -1,0 +1,10 @@
+{
+ "config.cumulus_menus.client.menu.active_menu": "Définit l'écran-titre du menu actif",
+ "config.cumulus_menus.client.menu.enable_menu_api": "Détermine si l'API de menus est activée ou non",
+ "config.cumulus_menus.client.menu.enable_menu_list_button": "Ajoute un bouton en haut à droite de l'écran du menu principal pour ouvrir un écran de sélection de menu",
+ "cumulus_menus.menu_title.minecraft": "Minecraft",
+ "gui.cumulus_menus.button.menu_launch": "Lancer le menu",
+ "gui.cumulus_menus.button.menu_list": "Liste des menus",
+ "gui.cumulus_menus.title.menu_selection": "Choisir un menu principal",
+ "pack.cumulus_menus.mod.description": "Ressources de Cumulus"
+}

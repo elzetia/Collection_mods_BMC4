@@ -1,0 +1,19 @@
+{
+ "euphoria_patcher.button.support": "Soutenir EP",
+ "euphoria_patcher.button.update": "Mettre à jour EP !",
+ "euphoria_patcher.donation.button": "Soutenir le projet",
+ "euphoria_patcher.donation.line1": "Bonjour !",
+ "euphoria_patcher.donation.line2": "Ravi de voir que vous appréciez %s !",
+ "euphoria_patcher.donation.line2.highlight": "Euphoria Patches",
+ "euphoria_patcher.donation.line3": "Ajouter de nouveaux réglages, effets et fonctionnalités représente %s de travail.",
+ "euphoria_patcher.donation.line3.highlight": "d'innombrables heures",
+ "euphoria_patcher.donation.line4": "Si vous aimez l'ambiance supplémentaire dans votre monde, pensez à %s.",
+ "euphoria_patcher.donation.line4.highlight": "soutenir le projet",
+ "euphoria_patcher.donation.line5": "Merci d'utiliser Euphoria Patches <3",
+ "euphoria_patcher.tooltip.remove": "Retirer le bouton de soutien ?",
+ "euphoria_patcher.tooltip.remove.hint": "(Maj + clic pour retirer)",
+ "euphoria_patcher.tooltip.support": "Soutenez Euphoria Patches !",
+ "euphoria_patcher.tooltip.update": "Mettez à jour Euphoria Patches !",
+ "fml.menu.mods.info.description.euphoria_patcher": "Un mod qui applique l'extension Euphoria Patches aux Complementary Shaders.\nActivez et modifiez les réglages d'Euphoria Patches dans le menu des réglages du pack de shaders.\nSignalez les problèmes sur Discord !",
+ "modmenu.descriptionTranslation.euphoria_patcher": "Un mod qui applique l'extension Euphoria Patches aux Complementary Shaders.\nActivez et modifiez les réglages d'Euphoria Patches dans le menu des réglages du pack de shaders.\nSignalez les problèmes sur Discord !"
+}

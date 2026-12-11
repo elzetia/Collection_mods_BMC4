@@ -1,0 +1,6 @@
+{
+ "resourcePack.continuity.default.description": "Verre, grès, bibliothèques",
+ "resourcePack.continuity.default.name": "Textures connectées par défaut",
+ "resourcePack.continuity.glass_pane_culling_fix.description": "Masque les faces entre les vitres",
+ "resourcePack.continuity.glass_pane_culling_fix.name": "Correctif de masquage des vitres"
+}

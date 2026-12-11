@@ -1,0 +1,9 @@
+{
+ "gui.charmofundying.config.renderTotem.description": "Si activé, affiche le totem équipé sur les joueurs.",
+ "gui.charmofundying.config.renderTotem.name": "Afficher le totem équipé",
+ "gui.charmofundying.config.xOffset.description": "Le décalage horizontal pour l'affichage du totem sur le joueur.",
+ "gui.charmofundying.config.xOffset.name": "Décalage horizontal d'affichage",
+ "gui.charmofundying.config.yOffset.description": "Le décalage vertical pour l'affichage du totem sur le joueur.",
+ "gui.charmofundying.config.yOffset.name": "Décalage vertical d'affichage",
+ "trinkets.slot.charm.charm": "Bibelot"
+}

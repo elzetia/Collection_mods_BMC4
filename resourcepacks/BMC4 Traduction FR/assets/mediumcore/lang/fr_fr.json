@@ -1,0 +1,5 @@
+{
+ "gamerule.mediumcoreMode": "Mode mediumcore",
+ "selectWorld.gameMode.mediumcore": "§eMediumcore§r",
+ "selectWorld.gameMode.mediumcore.info": "Mode Survie dont la vie maximale diminue à chaque vie perdue."
+}
