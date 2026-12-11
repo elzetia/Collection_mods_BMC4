@@ -78,6 +78,26 @@ n'y a rien de neuf).
 
 ---
 
+## Tu restes sur CurseForge ?
+
+C'est possible, par exemple si Prism n'arrive pas à connecter ton compte Microsoft. Les mises à jour du pack ne
+sont alors pas automatiques : il faut lancer un raccourci avant de jouer.
+
+1. Télécharge [Mettre-a-jour-BMC4.bat](pour-curseforge/Mettre-a-jour-BMC4.bat) : sur la page qui s'ouvre, clique
+   sur l'icône **Télécharger** (« Download raw file »). Range-le sur ton bureau.
+2. **Avant chaque partie**, double-clique dessus. Une fenêtre vérifie le pack, télécharge ce qui a changé, puis se
+   ferme toute seule. Lance ensuite BMC4 depuis CurseForge.
+3. La première fois, Windows peut afficher « Windows a protégé votre ordinateur » : clique sur **Informations
+   complémentaires**, puis **Exécuter quand même**. Au premier passage, le raccourci retire aussi les mods maison
+   que tu avais reçus sur Discord : il remet les bonnes versions.
+4. Active les packs de ressources **BMC4 Traduction FR** (tout en haut) et **BMC4-recettes**, comme à l'étape 5.
+
+Le raccourci trouve tout seul l'instance BMC4 dans le dossier CurseForge habituel. S'il dit « Je ne trouve pas ton
+instance BMC4 », mets-le dans le dossier de l'instance (dans CurseForge : les trois points de BMC4 → **Ouvrir le
+dossier**) et lance-le depuis là.
+
+---
+
 ## Pour ceux qui mettent le pack à jour
 
 Il faut Python 3 et Git.

@@ -31,6 +31,10 @@ Les personnes qui maintiennent ce dépôt parlent français : réponds-leur en f
 - Ne retire pas `.gitattributes` (`* -text`). Sinon Git convertit les fins de ligne sous Windows, les empreintes de
   `index.toml` ne correspondent plus aux fichiers servis, et l'installation échoue chez les joueurs.
 - Garde les noms de fichiers des jars avec leur version (`monmod-1.2.0.jar`).
+- `pour-curseforge/Mettre-a-jour-BMC4.bat` sert aux joueurs restés sur CurseForge. Il lance la même mise à jour à
+  la main, et packwiz ne le distribue pas. Au premier passage, il supprime les jars maison reçus à la main, d'après
+  une liste de préfixes (`livrereseau`, `marmitereseau`…). Si un nouveau mod maison a circulé à la main avant
+  d'entrer dans le pack, ajoute son préfixe à cette liste. Garde le fichier en UTF-8 avec des fins de ligne CRLF.
 
 ## Tester avant de pousser
 
