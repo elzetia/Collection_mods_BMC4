@@ -13,8 +13,16 @@ file = "mods/fastrecipebook-1.0.1.jar"
 hash = "31371ac1a8039319742599ffa78b374a839bfde79b4e15a7b3602c70a3297c29"
 
 [[files]]
+file = "mods/grouillots-1.0.0.jar"
+hash = "ff610982dd871b99ddc2e02b2358c76bd39c9709571c4f22ff356b714e47bc0f"
+
+[[files]]
 file = "mods/journalbmc-1.2.0-forge-1.20.1.jar"
 hash = "2c0bf5d21e51e1accd43b4ce9fe4ba6b2f4260de6f060770e2a51dac906f55f0"
+
+[[files]]
+file = "mods/les-alliages-0.2.0-forge-1.20.1.jar"
+hash = "83e34301fb0a8cca3e988f9d0cf1d1aee2d8daebae956ccbde77d1fd398ac9be"
 
 [[files]]
 file = "mods/livrereseau-1.0.0.jar"
