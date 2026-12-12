@@ -33,6 +33,10 @@ file = "mods/marmitereseau-1.0.1.jar"
 hash = "56f495180e00f70edf5003a0e45005cb46756082601a7c1114a6a0ec5875ade7"
 
 [[files]]
+file = "mods/sceptreduloup-1.0.0.jar"
+hash = "896035f5785ddc16d6f5f9f522b0ef121d755b3b987c28f41598bede2e87ebbb"
+
+[[files]]
 file = "resourcepacks/BMC4 Traduction FR/assets/adorabuild_structures/lang/fr_fr.json"
 hash = "747f7e068624ffceac98b325492473ff41af8664cca74043753104beb39a06ab"
 
