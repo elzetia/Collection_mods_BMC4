@@ -13,8 +13,8 @@ file = "mods/fastrecipebook-1.0.1.jar"
 hash = "31371ac1a8039319742599ffa78b374a839bfde79b4e15a7b3602c70a3297c29"
 
 [[files]]
-file = "mods/grouillots-1.0.2.jar"
-hash = "b27b315dbaa4c3cd717d894f0d92004440d2edff1a950acc1ed4e1be7794b664"
+file = "mods/grouillots-1.1.0.jar"
+hash = "900bb0c2a0ea0711b802be8952e92e00c00098425436cfb21667785c1adeee8d"
 
 [[files]]
 file = "mods/journalbmc-1.2.0-forge-1.20.1.jar"
